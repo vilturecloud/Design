@@ -1,0 +1,21 @@
+{
+  "roman": {
+    "status": "downloaded",
+    "file": "src/assets/images/brands/roman.png",
+    "sourceUrl": "https://roman.co.id/storage/settings/branding/main-logo-ZceKo1xZ.png"
+  },
+  "niro": {
+    "status": "downloaded",
+    "file": "src/assets/images/brands/niro.svg",
+    "sourceUrl": "https://img.nirogranite.co.id/2019/06/Nirogranite-logo-min.svg"
+  },
+  "platinum": {
+    "status": "downloaded",
+    "file": "src/assets/images/brands/platinum.webp",
+    "sourceUrl": "https://platinumceramics.com/assets/source/assets/thumbs/images/dev/images/content/cover_158_57_platinum-logo.png.webp"
+  },
+  "lifestone": {
+    "status": "review",
+    "reason": "500 Server Error: Internal Server Error for url: https://www.lifestoneindonesia.co.id/img/upload/1430.jpeg"
+  }
+}

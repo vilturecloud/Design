@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tordera-grey-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Tordera Grey installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FjNaEvWJv5Xzd9VqFILt4qQqGenveAXXW61QKaHFG.jpg&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Tordera Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F6lJ20xinskrD6zikm48Y3Q7U7kysroUOJHxUaJLE.webp&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Tordera Grey slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FEUF1r7R9poPImYfbUUwPWZpO751dNy6qN7JlXPrU.webp&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Tordera Grey slab 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FmTgucpKKS52gk5QgC5Ksp6sTIhUKTqCB7dYU77HM.webp&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Tordera Grey slab 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FzVd6Z9p3wwQ5a9oOQa469K030SbW2tHLRKx5Np6b.webp&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Tordera Grey slab 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FRPMW9q3Snqb4azhUZxch69r5i98CnItI72p03dKH.jpg&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Tordera Grey slab 80 X 80 CM | 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FiJDARVL6NQ727Wt92tg3gWcyOnsDyCXs0j0aNSw0.jpg&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Tordera Grey slab 80 X 80 CM | 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FEUAvxE9ctdthJDbIYjbvT6GJWkhdbNH1TZw2z2tN.jpg&w=3840&q=75"
+  },
+  {
+    "id": "tordera-grey-pattern-7",
+    "filename": "pattern-07.webp",
+    "type": "pattern",
+    "alt": "Tordera Grey slab 80 X 80 CM | 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F7VSlMlVBIcsKbJnGz5RjdDCI9LQDSnJ4OUQaB3yM.jpg&w=3840&q=75"
+  }
+]

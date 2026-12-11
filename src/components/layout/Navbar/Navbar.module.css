@@ -1,0 +1,266 @@
+.navbar {
+  position: fixed;
+  top: var(--navbar-offset);
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: calc(100% - 40px);
+  max-width: var(--navbar-width);
+  min-height: var(--navbar-height);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+  padding: 12px 24px;
+
+  background-color: var(--color-navbar);
+  border: 1px solid var(--color-border);
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+
+  box-shadow: var(--shadow-sm);
+  z-index: var(--z-navbar);
+
+  transition:
+    background-color var(--duration-normal),
+    border-color var(--duration-normal);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.desktopNavigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(16px, 2vw, 32px);
+}
+
+.navLink {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding-block: 14px;
+
+  background: transparent;
+  border: none;
+
+  color: var(--color-text-secondary);
+
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+
+  transition: color var(--duration-normal);
+}
+
+.navLink:hover,
+.navLink.active {
+  color: var(--color-text);
+}
+
+.indicator {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+
+  width: 100%;
+  height: 1px;
+
+  background-color: var(--color-text);
+}
+
+.dropdownWrapper {
+  position: relative;
+}
+
+.dropdownWrapper svg {
+  transition: transform var(--duration-normal);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+
+  width: 220px;
+  padding: 8px;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.dropdownLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 12px;
+
+  font-size: 12px;
+  color: var(--color-text-secondary);
+
+  transition:
+    background-color var(--duration-fast),
+    color var(--duration-fast);
+}
+
+.dropdownLink:hover,
+.dropdownLink[aria-current="page"] {
+  background-color: var(--color-hover);
+  color: var(--color-text);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+
+  flex-shrink: 0;
+  gap: 16px;
+}
+
+.favorite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 44px;
+
+  color: var(--color-text-secondary);
+
+  transition: color var(--duration-normal);
+}
+
+.favorite:hover,
+.favorite[aria-current="page"] {
+  color: var(--color-text);
+}
+
+.favorite[aria-current="page"] svg {
+  fill: currentColor;
+}
+
+.separator {
+  width: 1px;
+  height: 24px;
+
+  background-color: var(--color-border);
+}
+
+.menuButton {
+  display: none;
+
+  width: 44px;
+  height: 44px;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--color-border);
+  background: transparent;
+
+  color: var(--color-text);
+}
+
+.mobileNavigation {
+  display: none;
+}
+
+@media (max-width: 1100px) {
+  .desktopNavigation {
+    display: none;
+  }
+
+  .menuButton {
+    display: inline-flex;
+  }
+
+  .mobileNavigation {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-height: calc(100dvh - 130px);
+
+    padding: 16px 20px;
+
+    overflow-y: auto;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+
+    box-shadow: var(--shadow-lg);
+  }
+
+  .mobileLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px 4px;
+
+    border-bottom: 1px solid var(--color-border);
+
+    color: var(--color-text-secondary);
+
+    font-size: 16px;
+  }
+
+  .mobileLink[aria-current="page"] {
+    color: var(--color-text);
+    font-weight: 600;
+  }
+
+  .mobileLink:last-child {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    top: 12px;
+    width: calc(100% - 24px);
+
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .actions {
+    gap: 6px;
+  }
+
+  .favorite {
+    width: 26px;
+  }
+
+  .separator {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .favorite {
+    display: none;
+  }
+}

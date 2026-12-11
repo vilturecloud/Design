@@ -1,0 +1,164 @@
+{
+  "valentino": {
+    "website": "https://www.valentinogroup.id/",
+    "status": "review",
+    "candidates": [
+      {
+        "alt": "Valentino Group Logo",
+        "url": "https://www.valentinogroup.id/_next/image?url=%2Fimages%2Flogo%2FVGROUP-WHITE-REG.png&w=16&q=75&dpl=dpl_EpSoYv6EdZBdX4rddNRrUJbrU4Lp",
+        "className": "w-28 sm:w-32 h-auto",
+        "width": 0,
+        "height": 0,
+        "inHeader": true
+      },
+      {
+        "alt": "Valentino Group Logo",
+        "url": "https://www.valentinogroup.id/_next/image?url=%2Fimages%2Flogo%2FVGROUP-WHITE-REG.png&w=256&q=75&dpl=dpl_EpSoYv6EdZBdX4rddNRrUJbrU4Lp",
+        "className": "w-40 lg:w-48 xl:w-52 h-auto",
+        "width": 207,
+        "height": 74,
+        "inHeader": true
+      },
+      {
+        "alt": "Valentino Group",
+        "url": "https://www.valentinogroup.id/_next/image?url=%2Fimages%2Flogo%2FVGROUP-BLACK-SLIM.png&w=384&q=75&dpl=dpl_EpSoYv6EdZBdX4rddNRrUJbrU4Lp",
+        "className": "h-auto w-[120px] sm:w-[150px] md:w-[190px] mb-5 opacity-90",
+        "width": 384,
+        "height": 36,
+        "inHeader": false
+      },
+      {
+        "alt": "Valentino Group Logo",
+        "url": "https://www.valentinogroup.id/_next/image?url=%2Fimages%2Flogo%2FVGROUP.png&w=256&q=75&dpl=dpl_EpSoYv6EdZBdX4rddNRrUJbrU4Lp",
+        "className": "object-contain h-[50px] w-auto",
+        "width": 256,
+        "height": 86,
+        "inHeader": false
+      },
+      {
+        "alt": "Valentino Group Logo",
+        "url": "https://www.valentinogroup.id/_next/image?url=%2Fimages%2Flogo%2FVGROUP-SQUARE-BLACK.png&w=384&q=75&dpl=dpl_EpSoYv6EdZBdX4rddNRrUJbrU4Lp",
+        "className": "w-[300px] h-auto",
+        "width": 384,
+        "height": 323,
+        "inHeader": false
+      }
+    ]
+  },
+  "roman": {
+    "website": "https://roman.co.id/id",
+    "status": "review",
+    "candidates": [
+      {
+        "alt": "ROMAN",
+        "url": "https://roman.co.id/storage/settings/branding/main-logo-ZceKo1xZ.png",
+        "className": "mx-auto h-10 w-auto object-contain",
+        "width": 3807,
+        "height": 753,
+        "inHeader": false
+      }
+    ]
+  },
+  "niro": {
+    "website": "https://www.nirogranite.co.id/",
+    "status": "review",
+    "candidates": [
+      {
+        "alt": "logo-img",
+        "url": "https://img.nirogranite.co.id/2019/06/Nirogranite-logo-min.svg",
+        "className": "header-logo",
+        "width": 300,
+        "height": 47,
+        "inHeader": true
+      }
+    ]
+  },
+  "platinum": {
+    "website": "https://platinumceramics.com/platinum-ceramics",
+    "status": "review",
+    "candidates": [
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/assets/source/assets/thumbs/images/dev/images/content/cover_158_57_platinum-logo.png.webp",
+        "className": "logo-platinum",
+        "width": 158,
+        "height": 57,
+        "inHeader": true
+      },
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/images/material/ic-search.svg",
+        "className": "",
+        "width": 20,
+        "height": 20,
+        "inHeader": true
+      },
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/images/material/ic-search-black.svg",
+        "className": "",
+        "width": 20,
+        "height": 20,
+        "inHeader": true
+      },
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/assets/source/images/dev/images/content/logo-menu-product-1.png.webp",
+        "className": "",
+        "width": 144,
+        "height": 59,
+        "inHeader": true
+      },
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/assets/source/assets/thumbs/images/uploads/cover_550_360_frame-20803.png.webp",
+        "className": "",
+        "width": 550,
+        "height": 360,
+        "inHeader": true
+      },
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/assets/source/images/dev/images/content/logo-menu-product-2.png.webp",
+        "className": "",
+        "width": 80,
+        "height": 80,
+        "inHeader": true
+      },
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/assets/source/assets/thumbs/images/uploads/cover_550_360_frame-20803-1.png.webp",
+        "className": "",
+        "width": 550,
+        "height": 360,
+        "inHeader": true
+      },
+      {
+        "alt": "",
+        "url": "https://platinumceramics.com/assets/source/images/dev/images/content/platinum-logo.png.webp",
+        "className": "",
+        "width": 220,
+        "height": 120,
+        "inHeader": false
+      }
+    ]
+  },
+  "lifestone": {
+    "website": "https://www.lifestoneindonesia.co.id/",
+    "status": "review",
+    "candidates": [
+      {
+        "alt": "lifestone-logo",
+        "url": "https://www.lifestoneindonesia.co.id/img/upload/1430.jpeg",
+        "className": "",
+        "width": 0,
+        "height": 0,
+        "inHeader": true
+      }
+    ]
+  },
+  "infiniti": {
+    "status": "manual_review",
+    "reason": "Official logo source not confirmed"
+  }
+}

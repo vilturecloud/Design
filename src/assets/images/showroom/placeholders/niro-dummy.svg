@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600"
+     height="1200"
+     viewBox="0 0 600 1200">
+
+  <defs>
+    <filter id="stone">
+      <feTurbulence
+        type="fractalNoise"
+        baseFrequency="0.008 0.018"
+        numOctaves="5"
+        seed="24"/>
+
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+
+    <linearGradient id="base"
+                    x1="0" y1="0"
+                    x2="1" y2="1">
+      <stop offset="0" stop-color="#e9e8e3"/>
+      <stop offset=".5" stop-color="#d5d4cf"/>
+      <stop offset="1" stop-color="#e1e0dc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600"
+        height="1200"
+        fill="url(#base)"/>
+
+  <rect width="600"
+        height="1200"
+        filter="url(#stone)"
+        opacity=".18"/>
+
+  <g fill="none"
+     stroke="#969994"
+     stroke-linecap="round">
+
+    <path d="M-60 90 C170 220 90 340 300 490
+             S420 780 650 980"
+          stroke-width="3"
+          opacity=".45"/>
+
+    <path d="M-30 110 C180 230 110 360 310 500
+             S440 790 650 1000"
+          stroke-width="1.2"
+          opacity=".3"/>
+
+    <path d="M400 -30 C280 180 470 310 390 480
+             S270 750 510 950
+             S620 1120 540 1250"
+          stroke-width="2"
+          opacity=".3"/>
+
+    <path d="M-10 670 C130 710 180 890 320 950
+             S490 1080 620 1130"
+          stroke-width="1.5"
+          opacity=".25"/>
+  </g>
+</svg>

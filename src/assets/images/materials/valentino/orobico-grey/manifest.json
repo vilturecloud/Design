@@ -1,0 +1,93 @@
+[
+  {
+    "id": "orobico-grey-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Orobico Grey installed application 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FrkNV3e3xtZm0HwEL5WxPHLtqVQeu6JL2pc90tyv3.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-application-2",
+    "filename": "application-02.webp",
+    "type": "application",
+    "alt": "Orobico Grey installed application 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FbY2faWFlcSlF5SmkwQ3ahdMykQOJXhO7zvP4xhwi.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Orobico Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FXvep9i1zVUNS4p1pecD8XMHoT6D8ZVHisofEoou0.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F7dAmpszYhuAbTgqWiMDulDr0PJa7awNLDrFWwxN7.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Foqv8kkZK1qZYVowb4SD39nrOnDDzLLlTUM7UGJ60.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FafhGemLgsw1UlYwTrTQB3owyaK09kdnGBKIT10mb.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FioBuDTZbuJq2pkUG6yWPmNCVpIrL0NmhfhMxqmRR.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FBb0LDETqhuPZzPJel7xZaFC88mpFQEoWP8EE6BcX.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 6",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FWz5aFfwnSzQA6289se0D1CkjmADioJ0gkr96zwNw.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-7",
+    "filename": "pattern-07.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 7",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fh05qIdgXtPBGv4UvrFbZwAynaMDGvjtU6JM3AVTZ.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-8",
+    "filename": "pattern-08.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 120 X 120 CM | 80 X 80 CM | 60 X 60 CM 8",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FzZ12rUn0qSbv9Wmmgu5ujxZkzSruhsuubcmp4Dh3.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-9",
+    "filename": "pattern-09.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 160 X 80 CM | 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FU4AQLdv7Ku7QBAvL8xDPabVoEkOvgTr9AWQ4quQg.jpg&w=3840&q=75"
+  },
+  {
+    "id": "orobico-grey-pattern-10",
+    "filename": "pattern-10.webp",
+    "type": "pattern",
+    "alt": "Orobico Grey slab 160 X 80 CM | 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FFKmZZD3RkBhqMaLv4OqcQJwHka7tyqeSLKZXRnR6.jpg&w=3840&q=75"
+  }
+]

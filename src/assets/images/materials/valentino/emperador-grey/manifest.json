@@ -1,0 +1,37 @@
+[
+  {
+    "id": "emperador-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Emperador Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F8Oga59AK8gU4QFoSqGKOiRCXTBGIbchMNz0cmXPN.jpg&w=3840&q=75"
+  },
+  {
+    "id": "emperador-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Emperador Grey slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FR44eYk57vj0bBNBWwwvZjHM35gtDnHIjmNm9RkuZ.jpg&w=3840&q=75"
+  },
+  {
+    "id": "emperador-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Emperador Grey slab 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fl7OK9d1waXdPBZ21nUgDl1EIwjwbgXuM8VuqFqd9.jpg&w=3840&q=75"
+  },
+  {
+    "id": "emperador-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Emperador Grey slab 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FKmmFKbjugTEqieXsW1agdxDl3mQ3sFeSbJErrSaz.jpg&w=3840&q=75"
+  },
+  {
+    "id": "emperador-grey-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Emperador Grey slab 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FfObe6fob7z3ZBphlCi0pwsjJSzlRrR9pLdBTKLhO.jpg&w=3840&q=75"
+  }
+]

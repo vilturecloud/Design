@@ -1,0 +1,16 @@
+[
+  {
+    "id": "monte-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Monte Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FDYthA6ftYnJ5ij8hr304sfYCk6g2yEu2XzvzF3jQ.jpg&w=3840&q=75"
+  },
+  {
+    "id": "monte-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Monte Grey slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F6GHAwa72cmEQnvuEaVjFhQfn4CChn7s0xOK7ha0U.jpg&w=3840&q=75"
+  }
+]

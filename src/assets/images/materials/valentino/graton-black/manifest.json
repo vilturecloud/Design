@@ -1,0 +1,30 @@
+[
+  {
+    "id": "graton-black-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Graton Black installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FJLSBRXauUCoWtwJmo7wP0A649PpQV7pluI6ojHay.jpg&w=3840&q=75"
+  },
+  {
+    "id": "graton-black-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Graton Black",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FAKeRcIqlPIoJjXFEXHQewTzTGdWweNysvvV5hDxB.webp&w=3840&q=75"
+  },
+  {
+    "id": "graton-black-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Graton Black slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FgYND5GpzhghsF5DthdlTifttfmxVNYE8Ot8waO1x.webp&w=3840&q=75"
+  },
+  {
+    "id": "graton-black-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Graton Black slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FTAw1JJAgdidrTq7rtUeGh9AECi5JamNJ1TAi0jFP.jpg&w=3840&q=75"
+  }
+]

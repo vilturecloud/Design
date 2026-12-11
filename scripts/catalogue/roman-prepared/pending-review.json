@@ -1,0 +1,187 @@
+[
+  {
+    "warehouseName": "Alder Mahogant",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Alerdeen Grey",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Apilia Grey",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Archaic Peria",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Arno Charcoal",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Arodate Charcoal",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Caesar Grey",
+    "reason": "multiple-product-codes",
+    "candidates": [
+      {
+        "officialName": "dCaesar Grey",
+        "productCode": "GT809865FR",
+        "imageUrl": "https://roman.co.id/storage/products/GT809865FR/dCaesar_Grey_80x80_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dcaesar-grey",
+        "sourceUrl": "https://roman.co.id/id/products?page=10"
+      },
+      {
+        "officialName": "dCaesar Grey",
+        "productCode": "GT609860FR",
+        "imageUrl": "https://roman.co.id/storage/products/GT609860FR/dCaesar_Grey_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dcaesar-grey-2",
+        "sourceUrl": "https://roman.co.id/id/products?page=10"
+      }
+    ]
+  },
+  {
+    "warehouseName": "Canaria Tripe",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Clashville Pearl",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "D Beige",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Dacea Perus",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Edsa Rosato",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Faenza Savana",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Gaudy",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Ginostra Grigio",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Ginostra Parla",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Grindavik Grigio",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Grindavik Tierra",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Guary Brown",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Maine Caprio",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Melbourne Bianco",
+    "reason": "multiple-product-codes",
+    "candidates": [
+      {
+        "officialName": "dMelbourne Bianco",
+        "productCode": "GT809860FR",
+        "imageUrl": "https://roman.co.id/storage/products/GT809860FR/dMelbourne_Bianco_80x80_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dmelbourne-bianco",
+        "sourceUrl": "https://roman.co.id/id/products?page=25"
+      },
+      {
+        "officialName": "dMelbourne Bianco",
+        "productCode": "GT609897FR",
+        "imageUrl": "https://roman.co.id/storage/products/GT609897FR/dMelbourne_Bianco_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dmelbourne-bianco-2",
+        "sourceUrl": "https://roman.co.id/id/products?page=25"
+      }
+    ]
+  },
+  {
+    "warehouseName": "Misine Perla",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Pizzara Nero",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Salvador White",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Spezia Grigio",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Stanford Black",
+    "reason": "multiple-product-codes",
+    "candidates": [
+      {
+        "officialName": "dStanford Black",
+        "productCode": "GT605519CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT605519CR/dStanford_Black_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dstanford-black",
+        "sourceUrl": "https://roman.co.id/id/products?page=36"
+      },
+      {
+        "officialName": "dStanford Black",
+        "productCode": "GT635519CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT635519CR/dStanford_Black_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dstanford-black-2",
+        "sourceUrl": "https://roman.co.id/id/products?page=36"
+      }
+    ]
+  },
+  {
+    "warehouseName": "Vernasa",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  },
+  {
+    "warehouseName": "Yokohama Bons",
+    "reason": "identity-not-confirmed",
+    "candidates": []
+  }
+]

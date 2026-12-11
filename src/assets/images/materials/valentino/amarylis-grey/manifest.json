@@ -1,0 +1,44 @@
+[
+  {
+    "id": "amarylis-grey-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Amarylis Grey installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FpnZeuCG6x9L0EeddjN2D092NvKywmkocPdhL9Oen.jpg&w=3840&q=75"
+  },
+  {
+    "id": "amarylis-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Amarylis Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F7t90LK8eX7nrK1BXrQu1zHa9an7vT1JpuPvLGsSs.webp&w=3840&q=75"
+  },
+  {
+    "id": "amarylis-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Amarylis Grey slab 240 X 120 CM | 180 X 90 CM | 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FacDPUi2CdvHFUtUGfT1tfdbediNOlq5NhskDofxc.webp&w=3840&q=75"
+  },
+  {
+    "id": "amarylis-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Amarylis Grey slab 240 X 120 CM | 180 X 90 CM | 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fp7o27XHhdOmkTylMfVdfXGMoyNN8nTOcosC4ndMA.webp&w=3840&q=75"
+  },
+  {
+    "id": "amarylis-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Amarylis Grey slab 240 X 120 CM | 180 X 90 CM | 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fu6HTcGBzU5T32ZKmjnqXM6HozJmHcMhIkhUCZDFf.webp&w=3840&q=75"
+  },
+  {
+    "id": "amarylis-grey-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Amarylis Grey slab 240 X 120 CM | 180 X 90 CM | 120 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F5QYzXZZduY5WDVCJXV4mQCLwXZ7Bcj0hbnTdEASG.webp&w=3840&q=75"
+  }
+]

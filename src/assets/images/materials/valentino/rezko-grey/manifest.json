@@ -1,0 +1,37 @@
+[
+  {
+    "id": "rezko-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Rezko Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F5zIauU7XKWXQaNm7xB6YTLKlAEKMRWLxOV9y9wMK.webp&w=3840&q=75"
+  },
+  {
+    "id": "rezko-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Rezko Grey slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FrHQtRzt4NHslxPMTex25wOBF2NlAmzyn6TcoQrVh.webp&w=3840&q=75"
+  },
+  {
+    "id": "rezko-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Rezko Grey slab 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FAR81C2nBsHLHG1lBYSd0B5OcEcx29HXFFz73eN2I.webp&w=3840&q=75"
+  },
+  {
+    "id": "rezko-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Rezko Grey slab 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FVY4yr1PmNNtGWO9If4LcO4W74Q5kqa82rezRFz2H.webp&w=3840&q=75"
+  },
+  {
+    "id": "rezko-grey-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Rezko Grey slab 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FLE6m8JiQvsNqRaP5w5qH14P3zwvMOXDeEZPHODUu.webp&w=3840&q=75"
+  }
+]

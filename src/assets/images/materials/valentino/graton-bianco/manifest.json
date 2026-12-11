@@ -1,0 +1,30 @@
+[
+  {
+    "id": "graton-bianco-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Graton Bianco installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fzv0yvGOZjlggj6mv0GufOdCnfnlNOKtyjbI5txdG.jpg&w=3840&q=75"
+  },
+  {
+    "id": "graton-bianco-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Graton Bianco",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2Fov74haaDp2tY78xzltVLyDetYE7F8BoLGAY9SRQ8.webp&w=3840&q=75"
+  },
+  {
+    "id": "graton-bianco-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Graton Bianco slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fzg0D05rTyN628CuTDVBUAXPJgCGqmmw19EuWaqjd.webp&w=3840&q=75"
+  },
+  {
+    "id": "graton-bianco-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Graton Bianco slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FyyrxzpwEMycDOZpp14E9p8T4rPmVFu8IhoA7OOR0.webp&w=3840&q=75"
+  }
+]

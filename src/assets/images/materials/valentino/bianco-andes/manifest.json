@@ -1,0 +1,51 @@
+[
+  {
+    "id": "bianco-andes-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Bianco Andes installed application 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FvGvs7k9Y6wT5nuon4j42r6acUI7lAOB314Ot0lts.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bianco-andes-application-2",
+    "filename": "application-02.webp",
+    "type": "application",
+    "alt": "Bianco Andes installed application 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FlJaASVB17Nseb1XY0SgscgxAAeGpZaP41519MIe4.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bianco-andes-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Bianco Andes",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FvKFXBHsUz57tsd0WZKw1wPcORySLxldwi2RgLfkt.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bianco-andes-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Bianco Andes slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FOi8pxaoVoZzsosWh9lhlKQtir0c7bUNpLSNLNCUM.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bianco-andes-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Bianco Andes slab 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FuhvHC2q658mNqeXKrfRf3gKFQYph9ORNbz0FiZSB.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bianco-andes-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Bianco Andes slab 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FXPeueamSSLWRMI67eKKyCbedVC0316MKbFUmLAcI.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bianco-andes-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Bianco Andes slab 120 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FTxbul20VlOsZ2LBZyiafpz7D4sKXIDQtzkNHObQm.jpg&w=3840&q=75"
+  }
+]

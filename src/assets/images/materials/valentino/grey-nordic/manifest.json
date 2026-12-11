@@ -1,0 +1,51 @@
+[
+  {
+    "id": "grey-nordic-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Grey Nordic",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F9wgyjMco7y5W3T9w2uYT42R8OoHqKsZHkvD7RA08.jpg&w=3840&q=75"
+  },
+  {
+    "id": "grey-nordic-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Grey Nordic slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FrpAG309s5FUzavmXYdzme6c56rwcWOiu1dk6CHDS.webp&w=3840&q=75"
+  },
+  {
+    "id": "grey-nordic-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Grey Nordic slab 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fkomx1TwWhnYzUA2txRDAFBkpFPPYjyBuI2rEjgAL.webp&w=3840&q=75"
+  },
+  {
+    "id": "grey-nordic-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Grey Nordic slab 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FTjZE0ut2De0CQllKBSIJSBKgh74QLZvK1yBiKLdk.webp&w=3840&q=75"
+  },
+  {
+    "id": "grey-nordic-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Grey Nordic slab 120 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FdyNBI7znvGfL392Qw0i9G0ApE9Z0aPJzMSBjmgAf.webp&w=3840&q=75"
+  },
+  {
+    "id": "grey-nordic-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Grey Nordic slab 120 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FZsc21nRV6paJXJ9pue0TOQ64tBK7lgEPWOJsYocj.webp&w=3840&q=75"
+  },
+  {
+    "id": "grey-nordic-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Grey Nordic slab 80 X 80 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FgAJy6pYIDwZzQa7xBoKjh5icVRbWoJpW3h7AZQ4A.jpg&w=3840&q=75"
+  }
+]

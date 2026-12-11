@@ -1,0 +1,30 @@
+[
+  {
+    "id": "fantasy-black-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Fantasy Black",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FNIiGuVAg7t3vW8c4zRWGhJFds7xkSFsz71ytpVYx.jpg&w=3840&q=75"
+  },
+  {
+    "id": "fantasy-black-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Fantasy Black slab 100 X 100 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F8nf5idfqwzjV4zivC4aT4ceXP9tiDE3qV1Mi3Vlw.jpg&w=3840&q=75"
+  },
+  {
+    "id": "fantasy-black-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Fantasy Black slab 100 X 100 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FTXnTI09FAoQkqz5mb59TbI1zDDCUz0kyueL6psay.jpg&w=3840&q=75"
+  },
+  {
+    "id": "fantasy-black-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Fantasy Black slab 100 X 100 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FbEHkrRf4psfJoKQQgnCvS49ghrOHqj7QvbXYgMyV.jpg&w=3840&q=75"
+  }
+]

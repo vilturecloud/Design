@@ -1,0 +1,51 @@
+[
+  {
+    "id": "frizo-cenere-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Frizo Cenere",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FioBCharEK1x47uS0r5kZ8eSmbUNwJF2PXTZRARx5.jpg&w=3840&q=75"
+  },
+  {
+    "id": "frizo-cenere-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Frizo Cenere slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FxWwR4r1QiTHwcHCBYsLLQEB8pD6gpK5dKfhCDREl.jpg&w=3840&q=75"
+  },
+  {
+    "id": "frizo-cenere-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Frizo Cenere slab 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FPO5moKs7WnlINupxlFiiofaTgamHzBqpmosj4qVF.jpg&w=3840&q=75"
+  },
+  {
+    "id": "frizo-cenere-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Frizo Cenere slab 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FddAO7qJJasowgAmFTklq9UofDoUgU1n6Vjr6aMXj.jpg&w=3840&q=75"
+  },
+  {
+    "id": "frizo-cenere-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Frizo Cenere slab 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fy63lQMgSuASEMaeCYSwguH3jPMYUGgH51CIyPFrP.jpg&w=3840&q=75"
+  },
+  {
+    "id": "frizo-cenere-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Frizo Cenere slab 60 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FT0TxefXFfS0EjIX3xrBxol2PnAhdvOJwtGRnmZiC.jpg&w=3840&q=75"
+  },
+  {
+    "id": "frizo-cenere-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Frizo Cenere slab 60 X 60 CM 6",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F36UWwUtASQo57BmzX8DYTxYePTKPCGKY2edQ9VGB.jpg&w=3840&q=75"
+  }
+]

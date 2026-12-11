@@ -1,0 +1,30 @@
+[
+  {
+    "id": "graton-grey-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Graton Grey installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FSELUKJF30IipoTxZcNbviJYz9O18AOZaHVcJ2wWL.jpg&w=3840&q=75"
+  },
+  {
+    "id": "graton-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Graton Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FYoovXIqUwsfIMIgO7B8ROI7rSS0d1GydHLTI3l7M.webp&w=3840&q=75"
+  },
+  {
+    "id": "graton-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Graton Grey slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FtzikHJx2NVwIHyN4Mhfc6gtIVeRoMY91IIyRJhEF.webp&w=3840&q=75"
+  },
+  {
+    "id": "graton-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Graton Grey slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FrXsaGEVLEdJZgAUbpdIG1hX6HRG3aS45Qw8zhQ89.webp&w=3840&q=75"
+  }
+]

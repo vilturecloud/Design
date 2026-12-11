@@ -1,0 +1,201 @@
+{
+  "brand": {
+    "department": "Design Department",
+    "description": "The Material Archive",
+    "tagline": "Discover surfaces. Define spaces.",
+    "internalLibrary": "Internal Material Library"
+  },
+  "navigation": {
+    "home": "Home",
+    "collection": "Collection",
+    "inventory": "Inventory",
+    "locations": "Locations",
+    "favorites": "Favorites",
+    "projects": "Projects",
+    "suppliers": "Suppliers",
+    "activity": "Activity History"
+  },
+  "home": {
+    "eyebrow": "THE MATERIAL ARCHIVE / 001",
+    "titleFirst": "Beyond the",
+    "titleSecond": "surface.",
+    "description": "A curated archive of ceramic materials, textures, and architectural surfaces.",
+    "exploreCollection": "Explore Collection",
+    "viewInventory": "View Inventory",
+    "searchPlaceholder": "Search the material archive...",
+    "designSystem": "DESIGN SYSTEM / 002"
+  },
+  "layout": {
+    "more": "More",
+    "menu": "Menu",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "backToHome": "Back to Home",
+    "allRightsReserved": "All rights reserved.",
+    "quickLinks": "Quick Links",
+    "management": "Management"
+  },
+  "placeholder": {
+    "eyebrow": "THE MATERIAL ARCHIVE",
+    "title": "Under Development",
+    "description": "This page is currently being developed."
+  },
+  "notFound": {
+    "title": "Lost in the archive.",
+    "description": "The page you are looking for could not be found."
+  },
+  "status": {
+    "available": "Available",
+    "low-stock": "Low stock",
+    "borrowed": "Borrowed",
+    "in-transit": "In transit",
+    "unavailable": "Unavailable",
+    "not-checked": "Stock not checked"
+  },
+  "theme": {
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "language": {
+    "label": "Change language",
+    "english": "English",
+    "indonesian": "Indonesian"
+  },
+  "intro": {
+    "skip": "Skip intro"
+  },
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "back": "Back",
+    "viewAll": "View all",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "confirm": "Confirm",
+    "print": "Print",
+    "download": "Download"
+  },
+  "material": {
+    "name": "Material name",
+    "code": "Product code",
+    "brand": "Brand",
+    "category": "Category",
+    "size": "Size",
+    "color": "Color",
+    "finish": "Finish",
+    "texture": "Texture",
+    "supplier": "Supplier",
+    "specification": "Specification",
+    "photoGallery": "Photo Gallery"
+  },
+  "inventory": {
+    "totalMaterials": "Total materials",
+    "totalSamples": "Total samples",
+    "office": "Design Office",
+    "warehouse": "Warehouse",
+    "quantity": "Quantity",
+    "location": "Location",
+    "rack": "Rack",
+    "slot": "Slot",
+    "stockTransfer": "Stock Transfer",
+    "sampleBorrowing": "Sample Borrowing",
+    "returnSample": "Return Sample",
+    "addMaterial": "Add Material",
+    "sampleCount_one": "{{count}} sample",
+    "sampleCount_other": "{{count}} samples"
+  },
+  "showroom": {
+    "hero": {
+      "eyebrow": "DESIGN DEPARTMENT / MATERIAL ARCHIVE",
+      "titleFirst": "Beyond the",
+      "titleSecond": "surface.",
+      "description": "A curated archive of ceramic materials, textures, and architectural surfaces.",
+      "cta": "Explore Collection",
+      "scroll": "Scroll to discover"
+    },
+    "about": {
+      "label": "01 / THE ARCHIVE",
+      "titleFirst": "Material meets",
+      "titleSecond": "purpose.",
+      "description": "JATI. brings our ceramic sample collection into one digital space. Discover materials, explore their specifications, and locate samples across our design office and warehouse.",
+      "tagline": "Designed for designers."
+    },
+    "featured": {
+      "label": "02 / MATERIAL EXPLORATION",
+      "title": "Explore surfaces.",
+      "description": "Discover the character of every surface through its texture, finish, and material expression.",
+      "marble": "Marble",
+      "stone": "Stone",
+      "concrete": "Concrete",
+      "browse": "Browse materials"
+    },
+    "archive": {
+      "label": "03 / ARCHIVE DIRECTORY",
+      "title": "Your materials. One archive.",
+      "collection": "Explore our ceramic material collection.",
+      "inventory": "Manage samples and monitor their availability.",
+      "projects": "Organize materials for your design projects.",
+      "favorites": "Revisit your saved material selections."
+    },
+    "storage": {
+      "label": "04 / STORAGE DIRECTORY",
+      "title": "Find your materials.",
+      "description": "Locate ceramic samples across our physical storage locations.",
+      "officeDescription": "Material samples stored within the Design Department.",
+      "warehouseDescription": "Material samples stored in the warehouse.",
+      "explore": "Explore location"
+    }
+  },
+  "catalogue": {
+    "eyebrow": "THE MATERIAL ARCHIVE / COLLECTION",
+    "title": "Our Collection.",
+    "description": "Discover the character of every surface.",
+    "allBrands": "All Brands",
+    "materialFinder": "Material Finder",
+    "viewMaterial": "View Material",
+    "imagePending": "Product photo pending",
+    "specificationPending": "Specification pending",
+    "sizeCount": "{{count}} sizes",
+    "sizeCount_one": "{{count}} size",
+    "stockNotChecked": "Stock not checked",
+    "cataloguePending": "Catalogue data is being prepared.",
+    "officialSource": "Official product source",
+    "products": "Materials",
+    "office": "Office",
+    "warehouse": "Warehouse",
+    "partialInventory": "Inventory verification incomplete",
+    "verificationNotice": "Official catalogue — coverage in progress",
+    "brandCollection": "BRAND COLLECTION",
+    "indexedProducts_one": "{{count}} indexed product",
+    "indexedProducts_other": "{{count}} indexed products",
+    "browseOfficialCatalogue": "Official Catalogue",
+    "collectionCoverage": "Catalogue coverage in progress",
+    "selectBrand": "Select material brand",
+    "sortName": "Name / A–Z",
+    "allBrandsDescription": "Explore materials across our registered brands.",
+    "brandDescription": "Explore the material catalogue from {{brand}}.",
+    "dataNotice": "Product information is sourced from official catalogues. Internal sample availability requires separate verification.",
+    "search": {
+      "placeholder": "Search materials by name, brand or product code...",
+      "brandPlaceholder": "Search {{brand}} materials...",
+      "clear": "Clear search",
+      "noResultsTitle": "No materials found",
+      "noResultsDescription": "Try another keyword or adjust your filters."
+    },
+    "statistics": {
+      "materials": "Materials",
+      "brands": "Brands",
+      "locations": "Storage Locations"
+    },
+    "brandMonumentTitle": "{{brand}} Collection"
+  }
+}

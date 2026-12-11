@@ -1,0 +1,44 @@
+[
+  {
+    "id": "volta-brown-rust-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Volta Brown Rust",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FOEsaoMtDWP69XJy8mgOwmEEaEuGWhLCeQqnD4vn5.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-brown-rust-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Volta Brown Rust slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fk8BjcYVrTT6YCqZKi4zgUgnZt3Mity1bp1xSpDeN.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-brown-rust-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Volta Brown Rust slab 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FcM0UFVGCrkcc4oblYpLKUuepZyPU9BAZhyCQ5T1i.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-brown-rust-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Volta Brown Rust slab 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fn7Cnd1bfAQfHIIm7eTblwDG9k5XNNsbgTBI5q6YB.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-brown-rust-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Volta Brown Rust slab 120 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FBn4uiilJDntjntDpKH4lFhdY2nyM2sGrHaCWEYcH.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-brown-rust-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Volta Brown Rust slab 120 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FiUbbxUiPMvjLmgAB6eH58ZY3ncyJ5swvWEgRde56.jpg&w=3840&q=75"
+  }
+]

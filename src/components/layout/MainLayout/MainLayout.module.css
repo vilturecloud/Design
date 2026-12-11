@@ -1,0 +1,17 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100svh;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+
+  padding-top: calc(var(--navbar-height) + var(--navbar-offset) + 32px);
+}
+
+.homeMain {
+  padding-top: 0;
+}

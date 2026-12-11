@@ -1,0 +1,44 @@
+[
+  {
+    "id": "blue-venato-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Blue Venato installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FZIY0gqkYeyqrgKnHigFQIxbkZ6Glgu9b6l8Zul8n.png&w=3840&q=75"
+  },
+  {
+    "id": "blue-venato-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Blue Venato",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2Fwd14CI84aTqq9x70f65hi4hWI7Y5nd50h6EEVNk4.webp&w=3840&q=75"
+  },
+  {
+    "id": "blue-venato-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Blue Venato slab 240 X 120 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F3vf80jHYfK5EUy4341jtM0AQJftUbyx0yOUChDIK.webp&w=3840&q=75"
+  },
+  {
+    "id": "blue-venato-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Blue Venato slab 240 X 120 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FUIHr9JF8Fl3UbcBqosk5u7QjbI4TTJ7jG4PrvIRw.webp&w=3840&q=75"
+  },
+  {
+    "id": "blue-venato-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Blue Venato slab 240 X 120 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fyo2IMyd249QJRaNvLJiMuN0cR9qTEulbrm4i3rx5.webp&w=3840&q=75"
+  },
+  {
+    "id": "blue-venato-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Blue Venato slab 240 X 120 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FqLWKXpB3epKKdeng86zGQdPF2o9R8YhkyXJNM3Z8.webp&w=3840&q=75"
+  }
+]

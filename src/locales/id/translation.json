@@ -1,0 +1,198 @@
+{
+  "brand": {
+    "department": "Departemen Desain",
+    "description": "Arsip Material",
+    "tagline": "Jelajahi material. Ciptakan ruang.",
+    "internalLibrary": "Perpustakaan Material Internal"
+  },
+  "navigation": {
+    "home": "Beranda",
+    "collection": "Koleksi",
+    "inventory": "Inventaris",
+    "locations": "Lokasi",
+    "favorites": "Favorit",
+    "projects": "Proyek",
+    "suppliers": "Pemasok",
+    "activity": "Riwayat Aktivitas"
+  },
+  "home": {
+    "eyebrow": "ARSIP MATERIAL / 001",
+    "titleFirst": "Lebih dari",
+    "titleSecond": "permukaan.",
+    "description": "Arsip pilihan material keramik, tekstur, dan permukaan arsitektural.",
+    "exploreCollection": "Jelajahi Koleksi",
+    "viewInventory": "Lihat Inventaris",
+    "searchPlaceholder": "Cari dalam arsip material...",
+    "designSystem": "SISTEM DESAIN / 002"
+  },
+  "layout": {
+    "more": "Lainnya",
+    "menu": "Menu",
+    "openMenu": "Buka menu navigasi",
+    "closeMenu": "Tutup menu navigasi",
+    "backToHome": "Kembali ke Beranda",
+    "allRightsReserved": "Hak cipta dilindungi.",
+    "quickLinks": "Tautan Cepat",
+    "management": "Pengelolaan"
+  },
+  "placeholder": {
+    "eyebrow": "ARSIP MATERIAL",
+    "title": "Dalam Pengembangan",
+    "description": "Halaman ini sedang dalam tahap pengembangan."
+  },
+  "notFound": {
+    "title": "Tersesat dalam arsip.",
+    "description": "Halaman yang kamu cari tidak dapat ditemukan."
+  },
+  "status": {
+    "available": "Tersedia",
+    "low-stock": "Stok terbatas",
+    "borrowed": "Dipinjam",
+    "in-transit": "Dalam perpindahan",
+    "unavailable": "Tidak tersedia",
+    "not-checked": "Stok belum diperiksa"
+  },
+  "theme": {
+    "light": "Mode Terang",
+    "dark": "Mode Gelap",
+    "switchToLight": "Beralih ke mode terang",
+    "switchToDark": "Beralih ke mode gelap"
+  },
+  "language": {
+    "label": "Ganti bahasa",
+    "english": "Bahasa Inggris",
+    "indonesian": "Bahasa Indonesia"
+  },
+  "intro": {
+    "skip": "Lewati intro"
+  },
+  "common": {
+    "search": "Cari",
+    "filter": "Filter",
+    "sort": "Urutkan",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "close": "Tutup",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "add": "Tambah",
+    "back": "Kembali",
+    "viewAll": "Lihat semua",
+    "loading": "Memuat...",
+    "noResults": "Tidak ada hasil ditemukan",
+    "confirm": "Konfirmasi",
+    "print": "Cetak",
+    "download": "Unduh"
+  },
+  "material": {
+    "name": "Nama material",
+    "code": "Kode produk",
+    "brand": "Merek",
+    "category": "Kategori",
+    "size": "Ukuran",
+    "color": "Warna",
+    "finish": "Finishing",
+    "texture": "Tekstur",
+    "supplier": "Pemasok",
+    "specification": "Spesifikasi",
+    "photoGallery": "Galeri Foto"
+  },
+  "inventory": {
+    "totalMaterials": "Total material",
+    "totalSamples": "Total sampel",
+    "office": "Kantor Desain",
+    "warehouse": "Gudang",
+    "quantity": "Jumlah",
+    "location": "Lokasi",
+    "rack": "Rak",
+    "slot": "Slot",
+    "stockTransfer": "Perpindahan Stok",
+    "sampleBorrowing": "Peminjaman Sampel",
+    "returnSample": "Pengembalian Sampel",
+    "addMaterial": "Tambah Material",
+    "sampleCount_other": "{{count}} sampel"
+  },
+  "showroom": {
+    "hero": {
+      "eyebrow": "DEPARTEMEN DESAIN / ARSIP MATERIAL",
+      "titleFirst": "Lebih dari",
+      "titleSecond": "permukaan.",
+      "description": "Arsip pilihan material keramik, tekstur, dan permukaan arsitektural.",
+      "cta": "Jelajahi Koleksi",
+      "scroll": "Gulir untuk menjelajahi"
+    },
+    "about": {
+      "label": "01 / TENTANG ARSIP",
+      "titleFirst": "Material dan",
+      "titleSecond": "fungsi.",
+      "description": "JATI. menyatukan koleksi sampel keramik dalam satu ruang digital. Jelajahi material, lihat spesifikasi, dan temukan lokasi sampel di kantor desain maupun gudang.",
+      "tagline": "Dirancang untuk desainer."
+    },
+    "featured": {
+      "label": "02 / EKSPLORASI MATERIAL",
+      "title": "Jelajahi material.",
+      "description": "Temukan karakter setiap permukaan melalui tekstur, finishing, dan ekspresi materialnya.",
+      "marble": "Marmer",
+      "stone": "Batu Alam",
+      "concrete": "Beton",
+      "browse": "Jelajahi material"
+    },
+    "archive": {
+      "label": "03 / DIREKTORI ARSIP",
+      "title": "Seluruh material. Satu arsip.",
+      "collection": "Jelajahi koleksi material keramik kami.",
+      "inventory": "Kelola sampel dan pantau ketersediaannya.",
+      "projects": "Atur material untuk kebutuhan proyek desain.",
+      "favorites": "Lihat kembali pilihan material favoritmu."
+    },
+    "storage": {
+      "label": "04 / DIREKTORI PENYIMPANAN",
+      "title": "Temukan materialmu.",
+      "description": "Temukan sampel keramik berdasarkan lokasi penyimpanan fisiknya.",
+      "officeDescription": "Sampel material yang disimpan di Departemen Desain.",
+      "warehouseDescription": "Sampel material yang disimpan di gudang.",
+      "explore": "Jelajahi lokasi"
+    }
+  },
+  "catalogue": {
+    "eyebrow": "ARSIP MATERIAL / KOLEKSI",
+    "title": "Koleksi Kami.",
+    "description": "Temukan karakter setiap permukaan.",
+    "allBrands": "Semua Brand",
+    "materialFinder": "Pencarian Material",
+    "viewMaterial": "Lihat Material",
+    "imagePending": "Foto produk belum tersedia",
+    "specificationPending": "Spesifikasi belum tersedia",
+    "sizeCount": "{{count}} ukuran",
+    "stockNotChecked": "Stok belum diperiksa",
+    "cataloguePending": "Data katalog sedang disiapkan.",
+    "officialSource": "Sumber produk resmi",
+    "products": "Material",
+    "office": "Kantor",
+    "warehouse": "Gudang",
+    "partialInventory": "Pemeriksaan inventaris belum lengkap",
+    "verificationNotice": "Katalog resmi — pendataan bertahap",
+    "brandCollection": "KOLEKSI BRAND",
+    "indexedProducts_other": "{{count}} produk terindeks",
+    "browseOfficialCatalogue": "Katalog Resmi",
+    "collectionCoverage": "Pendataan katalog bertahap",
+    "selectBrand": "Pilih brand material",
+    "sortName": "Nama / A–Z",
+    "allBrandsDescription": "Jelajahi material dari seluruh brand yang terdaftar.",
+    "brandDescription": "Jelajahi katalog material dari {{brand}}.",
+    "dataNotice": "Informasi produk berasal dari katalog resmi. Ketersediaan sampel internal memerlukan pemeriksaan terpisah.",
+    "search": {
+      "placeholder": "Cari material berdasarkan nama, merek atau kode produk...",
+      "brandPlaceholder": "Cari material {{brand}}...",
+      "clear": "Hapus pencarian",
+      "noResultsTitle": "Material tidak ditemukan",
+      "noResultsDescription": "Coba kata kunci lain atau sesuaikan filter."
+    },
+    "statistics": {
+      "materials": "Material",
+      "brands": "Merek",
+      "locations": "Lokasi Penyimpanan"
+    },
+    "brandMonumentTitle": "Koleksi {{brand}}"
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "neptune-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Neptune Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FrAZasntojWJWzurXgS4SNX2Ork7RaJRuA0nOhI3I.jpg&w=3840&q=75"
+  },
+  {
+    "id": "neptune-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Neptune Grey slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F3NsprLE4Nzcpk0wYfTh1xrVmsjl01HLvkqOHDgg8.jpg&w=3840&q=75"
+  }
+]

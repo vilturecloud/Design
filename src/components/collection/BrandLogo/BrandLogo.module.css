@@ -1,0 +1,84 @@
+/* ========================================
+   JATI. — MONUMENT BRAND LOGO
+   ======================================== */
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: min(100%, 440px);
+  height: 100px;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  background: transparent;
+  border: none;
+}
+
+.logo {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  object-position: center;
+
+  user-select: none;
+  pointer-events: none;
+}
+
+/* OPTICAL BRAND SIZING */
+
+.container[data-brand='valentino'] {
+  width: min(100%, 440px);
+  height: 100px;
+}
+
+.container[data-brand='roman'] {
+  width: min(100%, 360px);
+  height: 84px;
+}
+
+.container[data-brand='niro'] {
+  width: min(100%, 400px);
+  height: 90px;
+}
+
+.container[data-brand='platinum'] {
+  width: min(100%, 250px);
+  height: 96px;
+}
+
+.container[data-brand='lifestone'] {
+  width: min(100%, 320px);
+  height: 110px;
+}
+
+/* WHITE LOGO ON DARK SURFACE */
+
+.container[data-brand='infiniti'] {
+  width: min(100%, 260px);
+  height: 125px;
+
+  padding: 12px;
+
+  background: #242424;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 270px;
+    max-height: 80px;
+  }
+
+  .container[data-brand='infiniti'] {
+    max-width: 180px;
+    max-height: 90px;
+  }
+}

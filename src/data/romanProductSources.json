@@ -1,0 +1,896 @@
+[
+  {
+    "slug": "aguilar-machiato",
+    "warehouseName": "Aguilar Machiato",
+    "officialName": "dAguilar Machiato",
+    "productCode": "G447260",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=3",
+    "productUrl": "https://roman.co.id/id/products/daguilar-machiato",
+    "imageUrl": "https://roman.co.id/storage/products/G447260/dAguilar_Grigio_40x40_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dAguilar Machiato",
+        "productCode": "G447260",
+        "imageUrl": "https://roman.co.id/storage/products/G447260/dAguilar_Grigio_40x40_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/daguilar-machiato",
+        "sourceUrl": "https://roman.co.id/id/products?page=3"
+      }
+    ]
+  },
+  {
+    "slug": "antica-ornament",
+    "warehouseName": "Antica Ornament",
+    "officialName": "dAntica Ornament",
+    "productCode": "GTA332720R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=4",
+    "productUrl": "https://roman.co.id/id/products/dantica-ornament",
+    "imageUrl": "https://roman.co.id/storage/products/GTA332720R/dAntica_Ornament_30x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dAntica Ornament",
+        "productCode": "GTA332720R",
+        "imageUrl": "https://roman.co.id/storage/products/GTA332720R/dAntica_Ornament_30x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dantica-ornament",
+        "sourceUrl": "https://roman.co.id/id/products?page=4"
+      }
+    ]
+  },
+  {
+    "slug": "archaic-grigio",
+    "warehouseName": "Archaic Grigio",
+    "officialName": "dArchaic Grigio",
+    "productCode": "GT1262559R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=5",
+    "productUrl": "https://roman.co.id/id/products/darchaic-grigio",
+    "imageUrl": "https://roman.co.id/storage/products/GT1262559R/dArchaic_Grigio_120x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dArchaic Grigio",
+        "productCode": "GT1262559R",
+        "imageUrl": "https://roman.co.id/storage/products/GT1262559R/dArchaic_Grigio_120x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/darchaic-grigio",
+        "sourceUrl": "https://roman.co.id/id/products?page=5"
+      }
+    ]
+  },
+  {
+    "slug": "bangka-fossil",
+    "warehouseName": "Bangka Fossil",
+    "officialName": "dBangka Fossil",
+    "productCode": "GL638077",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=7",
+    "productUrl": "https://roman.co.id/id/products/dbangka-fossil",
+    "imageUrl": "https://roman.co.id/storage/products/GL638077/dBangka_Fossil_30x60_Kepingan.png",
+    "variants": [
+      {
+        "officialName": "dBangka Fossil",
+        "productCode": "GL638077",
+        "imageUrl": "https://roman.co.id/storage/products/GL638077/dBangka_Fossil_30x60_Kepingan.png",
+        "productUrl": "https://roman.co.id/id/products/dbangka-fossil",
+        "sourceUrl": "https://roman.co.id/id/products?page=7"
+      }
+    ]
+  },
+  {
+    "slug": "bangka-grey",
+    "warehouseName": "Bangka Grey",
+    "officialName": "dBangka Grey",
+    "productCode": "GL638076",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=7",
+    "productUrl": "https://roman.co.id/id/products/dbangka-grey",
+    "imageUrl": "https://roman.co.id/storage/products/GL638076/dBangka_Grey_30x60_Kepingan.png",
+    "variants": [
+      {
+        "officialName": "dBangka Grey",
+        "productCode": "GL638076",
+        "imageUrl": "https://roman.co.id/storage/products/GL638076/dBangka_Grey_30x60_Kepingan.png",
+        "productUrl": "https://roman.co.id/id/products/dbangka-grey",
+        "sourceUrl": "https://roman.co.id/id/products?page=7"
+      }
+    ]
+  },
+  {
+    "slug": "blizzard-avorio",
+    "warehouseName": "Blizzard Avorio",
+    "officialName": "dBlizzard Avorio",
+    "productCode": "GT632402R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=8",
+    "productUrl": "https://roman.co.id/id/products/dblizzard-avorio",
+    "imageUrl": "https://roman.co.id/storage/products/GT632402R/dBlizzard_Avorio_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dBlizzard Avorio",
+        "productCode": "GT632402R",
+        "imageUrl": "https://roman.co.id/storage/products/GT632402R/dBlizzard_Avorio_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dblizzard-avorio",
+        "sourceUrl": "https://roman.co.id/id/products?page=8"
+      }
+    ]
+  },
+  {
+    "slug": "blizzard-grigio",
+    "warehouseName": "Blizzard Grigio",
+    "officialName": "dBlizzard Grigio",
+    "productCode": "GT632401R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=8",
+    "productUrl": "https://roman.co.id/id/products/dblizzard-grigio",
+    "imageUrl": "https://roman.co.id/storage/products/GT632401R/dBlizzard_Grigio_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dBlizzard Grigio",
+        "productCode": "GT632401R",
+        "imageUrl": "https://roman.co.id/storage/products/GT632401R/dBlizzard_Grigio_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dblizzard-grigio",
+        "sourceUrl": "https://roman.co.id/id/products?page=8"
+      }
+    ]
+  },
+  {
+    "slug": "blizzard-perla",
+    "warehouseName": "Blizzard Perla",
+    "officialName": "dBlizzard Perla",
+    "productCode": "GT632400R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=8",
+    "productUrl": "https://roman.co.id/id/products/dblizzard-perla",
+    "imageUrl": "https://roman.co.id/storage/products/GT632400R/dBlizzard_Perla_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dBlizzard Perla",
+        "productCode": "GT632400R",
+        "imageUrl": "https://roman.co.id/storage/products/GT632400R/dBlizzard_Perla_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dblizzard-perla",
+        "sourceUrl": "https://roman.co.id/id/products?page=8"
+      }
+    ]
+  },
+  {
+    "slug": "castellum-grigio",
+    "warehouseName": "Castellum Grigio",
+    "officialName": "dCastellum Grigio",
+    "productCode": "GT632453R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=12",
+    "productUrl": "https://roman.co.id/id/products/dcastellum-grigio",
+    "imageUrl": "https://roman.co.id/storage/products/GT632453R/dCastellum_Grigio_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dCastellum Grigio",
+        "productCode": "GT632453R",
+        "imageUrl": "https://roman.co.id/storage/products/GT632453R/dCastellum_Grigio_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dcastellum-grigio",
+        "sourceUrl": "https://roman.co.id/id/products?page=12"
+      }
+    ]
+  },
+  {
+    "slug": "castellum-perla",
+    "warehouseName": "Castellum Perla",
+    "officialName": "dCastellum Perla",
+    "productCode": "GT632451R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=12",
+    "productUrl": "https://roman.co.id/id/products/dcastellum-perla",
+    "imageUrl": "https://roman.co.id/storage/products/GT632451R/dCastellum_Perla_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dCastellum Perla",
+        "productCode": "GT632451R",
+        "imageUrl": "https://roman.co.id/storage/products/GT632451R/dCastellum_Perla_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dcastellum-perla",
+        "sourceUrl": "https://roman.co.id/id/products?page=12"
+      }
+    ]
+  },
+  {
+    "slug": "ceylon-pine",
+    "warehouseName": "Ceylon Pine",
+    "officialName": "dCeylon Pine",
+    "productCode": "GT603002R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=13",
+    "productUrl": "https://roman.co.id/id/products/dceylon-pine",
+    "imageUrl": "https://roman.co.id/storage/products/GT603002R/dCeylon_Pine_60c60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dCeylon Pine",
+        "productCode": "GT603002R",
+        "imageUrl": "https://roman.co.id/storage/products/GT603002R/dCeylon_Pine_60c60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dceylon-pine",
+        "sourceUrl": "https://roman.co.id/id/products?page=13"
+      }
+    ]
+  },
+  {
+    "slug": "concreto-charcoal",
+    "warehouseName": "Concreto Charcoal",
+    "officialName": "dConcreto Charcoal",
+    "productCode": "GT1262004R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=14",
+    "productUrl": "https://roman.co.id/id/products/dconcreto-charcoal",
+    "imageUrl": "https://roman.co.id/storage/products/GT1262004R/dConcreto_Charcoal_120x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dConcreto Charcoal",
+        "productCode": "GT1262004R",
+        "imageUrl": "https://roman.co.id/storage/products/GT1262004R/dConcreto_Charcoal_120x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dconcreto-charcoal",
+        "sourceUrl": "https://roman.co.id/id/products?page=14"
+      }
+    ]
+  },
+  {
+    "slug": "crenata-maple",
+    "warehouseName": "Crenata Maple",
+    "officialName": "dCrenata Maple",
+    "productCode": "GT1225516R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=14",
+    "productUrl": "https://roman.co.id/id/products/dcrenata-maple",
+    "imageUrl": "https://roman.co.id/storage/products/GT1225516R/dCrenata_Maple_120x20_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dCrenata Maple",
+        "productCode": "GT1225516R",
+        "imageUrl": "https://roman.co.id/storage/products/GT1225516R/dCrenata_Maple_120x20_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dcrenata-maple",
+        "sourceUrl": "https://roman.co.id/id/products?page=14"
+      }
+    ]
+  },
+  {
+    "slug": "faenza-terra",
+    "warehouseName": "Faenza Terra",
+    "officialName": "Faenza Terra",
+    "productCode": "G330504",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=44",
+    "productUrl": "https://roman.co.id/id/products/faenza-terra",
+    "imageUrl": "https://roman.co.id/storage/products/G330504/Faenza_Terra_30x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "Faenza Terra",
+        "productCode": "G330504",
+        "imageUrl": "https://roman.co.id/storage/products/G330504/Faenza_Terra_30x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/faenza-terra",
+        "sourceUrl": "https://roman.co.id/id/products?page=44"
+      }
+    ]
+  },
+  {
+    "slug": "fingal-charcoal",
+    "warehouseName": "Fingal Charcoal",
+    "officialName": "dFingal Charcoal",
+    "productCode": "GT605557CR",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=17",
+    "productUrl": "https://roman.co.id/id/products/dfingal-charcoal",
+    "imageUrl": "https://roman.co.id/storage/products/GT605557CR/dFingal_Charcoal_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dFingal Charcoal",
+        "productCode": "GT605557CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT605557CR/dFingal_Charcoal_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dfingal-charcoal",
+        "sourceUrl": "https://roman.co.id/id/products?page=17"
+      }
+    ]
+  },
+  {
+    "slug": "gaudy-forte",
+    "warehouseName": "Gaudy Forte",
+    "officialName": "dGaudy Forte",
+    "productCode": "GTA332730R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=17",
+    "productUrl": "https://roman.co.id/id/products/dgaudy-forte",
+    "imageUrl": "https://roman.co.id/storage/products/GTA332730R/dGaudy_Forte_30x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dGaudy Forte",
+        "productCode": "GTA332730R",
+        "imageUrl": "https://roman.co.id/storage/products/GTA332730R/dGaudy_Forte_30x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dgaudy-forte",
+        "sourceUrl": "https://roman.co.id/id/products?page=17"
+      }
+    ]
+  },
+  {
+    "slug": "ginostra-charcoal",
+    "warehouseName": "Ginostra Charcoal",
+    "officialName": "dGinostra Charcoal",
+    "productCode": "GT635525R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=18",
+    "productUrl": "https://roman.co.id/id/products/dginostra-charcoal",
+    "imageUrl": "https://roman.co.id/storage/products/GT635525R/dGinostra_Charcoal_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dGinostra Charcoal",
+        "productCode": "GT635525R",
+        "imageUrl": "https://roman.co.id/storage/products/GT635525R/dGinostra_Charcoal_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dginostra-charcoal",
+        "sourceUrl": "https://roman.co.id/id/products?page=18"
+      }
+    ]
+  },
+  {
+    "slug": "hakodate-grey",
+    "warehouseName": "Hakodate Grey",
+    "officialName": "dHakodate Grey",
+    "productCode": "GT332503R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=19",
+    "productUrl": "https://roman.co.id/id/products/dhakodate-grey",
+    "imageUrl": "https://roman.co.id/storage/products/GT332503R/dHakodate_Grey_30x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dHakodate Grey",
+        "productCode": "GT332503R",
+        "imageUrl": "https://roman.co.id/storage/products/GT332503R/dHakodate_Grey_30x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dhakodate-grey",
+        "sourceUrl": "https://roman.co.id/id/products?page=19"
+      }
+    ]
+  },
+  {
+    "slug": "helsinki-bone",
+    "warehouseName": "Helsinki Bone",
+    "officialName": "dHelsinki Bone",
+    "productCode": "GT609758FR",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=19",
+    "productUrl": "https://roman.co.id/id/products/dhelsinki-bone",
+    "imageUrl": "https://roman.co.id/storage/products/GT609758FR/dHelsinki_Bone_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dHelsinki Bone",
+        "productCode": "GT609758FR",
+        "imageUrl": "https://roman.co.id/storage/products/GT609758FR/dHelsinki_Bone_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dhelsinki-bone",
+        "sourceUrl": "https://roman.co.id/id/products?page=19"
+      }
+    ]
+  },
+  {
+    "slug": "jati-bruno",
+    "warehouseName": "Jati Bruno",
+    "officialName": "dJati Bruno",
+    "productCode": "GT612234R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=21",
+    "productUrl": "https://roman.co.id/id/products/djati-bruno",
+    "imageUrl": "https://roman.co.id/storage/products/GT612234R/dJati_Bruno_60x15_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dJati Bruno",
+        "productCode": "GT612234R",
+        "imageUrl": "https://roman.co.id/storage/products/GT612234R/dJati_Bruno_60x15_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/djati-bruno",
+        "sourceUrl": "https://roman.co.id/id/products?page=21"
+      }
+    ]
+  },
+  {
+    "slug": "jeju-black",
+    "warehouseName": "Jeju Black",
+    "officialName": "dJeju Black",
+    "productCode": "GT632802R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=21",
+    "productUrl": "https://roman.co.id/id/products/djeju-black",
+    "imageUrl": "https://roman.co.id/storage/products/GT632802R/dJeju_Black_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dJeju Black",
+        "productCode": "GT632802R",
+        "imageUrl": "https://roman.co.id/storage/products/GT632802R/dJeju_Black_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/djeju-black",
+        "sourceUrl": "https://roman.co.id/id/products?page=21"
+      }
+    ]
+  },
+  {
+    "slug": "jeju-grey",
+    "warehouseName": "Jeju Grey",
+    "officialName": "dJeju Grey",
+    "productCode": "GT632801R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=21",
+    "productUrl": "https://roman.co.id/id/products/djeju-grey",
+    "imageUrl": "https://roman.co.id/storage/products/GT632801R/dJeju_Grey_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dJeju Grey",
+        "productCode": "GT632801R",
+        "imageUrl": "https://roman.co.id/storage/products/GT632801R/dJeju_Grey_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/djeju-grey",
+        "sourceUrl": "https://roman.co.id/id/products?page=21"
+      }
+    ]
+  },
+  {
+    "slug": "lumber-beige",
+    "warehouseName": "Lumber Beige",
+    "officialName": "dLumber Beige",
+    "productCode": "GT615531R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=23",
+    "productUrl": "https://roman.co.id/id/products/dlumber-beige",
+    "imageUrl": "https://roman.co.id/storage/products/GT615531R/dLumber_Beige_60x15_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dLumber Beige",
+        "productCode": "GT615531R",
+        "imageUrl": "https://roman.co.id/storage/products/GT615531R/dLumber_Beige_60x15_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dlumber-beige",
+        "sourceUrl": "https://roman.co.id/id/products?page=23"
+      }
+    ]
+  },
+  {
+    "slug": "lumber-brown",
+    "warehouseName": "Lumber Brown",
+    "officialName": "dLumber Brown",
+    "productCode": "GT615532R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=23",
+    "productUrl": "https://roman.co.id/id/products/dlumber-brown",
+    "imageUrl": "https://roman.co.id/storage/products/GT615532R/dLumber_Brown_60x15_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dLumber Brown",
+        "productCode": "GT615532R",
+        "imageUrl": "https://roman.co.id/storage/products/GT615532R/dLumber_Brown_60x15_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dlumber-brown",
+        "sourceUrl": "https://roman.co.id/id/products?page=23"
+      }
+    ]
+  },
+  {
+    "slug": "maine-grigio",
+    "warehouseName": "Maine Grigio",
+    "officialName": "dMaine Grigio",
+    "productCode": "GT602428R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=24",
+    "productUrl": "https://roman.co.id/id/products/dmaine-grigio",
+    "imageUrl": "https://roman.co.id/storage/products/GT602428R/dMaine_Grigio_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dMaine Grigio",
+        "productCode": "GT602428R",
+        "imageUrl": "https://roman.co.id/storage/products/GT602428R/dMaine_Grigio_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dmaine-grigio",
+        "sourceUrl": "https://roman.co.id/id/products?page=24"
+      }
+    ]
+  },
+  {
+    "slug": "melbourne-white",
+    "warehouseName": "Melbourne White",
+    "officialName": "dMelbourne White",
+    "productCode": "GT602121R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=25",
+    "productUrl": "https://roman.co.id/id/products/dmelbourne-white",
+    "imageUrl": "https://roman.co.id/storage/products/GT602121R/dMelbourne_White_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dMelbourne White",
+        "productCode": "GT602121R",
+        "imageUrl": "https://roman.co.id/storage/products/GT602121R/dMelbourne_White_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dmelbourne-white",
+        "sourceUrl": "https://roman.co.id/id/products?page=25"
+      }
+    ]
+  },
+  {
+    "slug": "meranti-rosato",
+    "warehouseName": "Meranti Rosato",
+    "officialName": "dMeranti Rosato",
+    "productCode": "GT612236R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=25",
+    "productUrl": "https://roman.co.id/id/products/dmeranti-rosato",
+    "imageUrl": "https://roman.co.id/storage/products/GT612236R/dMeranti_Rosato_60x15_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dMeranti Rosato",
+        "productCode": "GT612236R",
+        "imageUrl": "https://roman.co.id/storage/products/GT612236R/dMeranti_Rosato_60x15_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dmeranti-rosato",
+        "sourceUrl": "https://roman.co.id/id/products?page=25"
+      }
+    ]
+  },
+  {
+    "slug": "oslo-cenere",
+    "warehouseName": "Oslo Cenere",
+    "officialName": "Oslo Cenere",
+    "productCode": "GT632012CR",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=46",
+    "productUrl": "https://roman.co.id/id/products/oslo-cenere",
+    "imageUrl": "https://roman.co.id/storage/products/GT632012CR/Oslo_Cenere_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "Oslo Cenere",
+        "productCode": "GT632012CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT632012CR/Oslo_Cenere_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/oslo-cenere",
+        "sourceUrl": "https://roman.co.id/id/products?page=46"
+      }
+    ]
+  },
+  {
+    "slug": "oslo-charcoal",
+    "warehouseName": "Oslo Charcoal",
+    "officialName": "Oslo Charcoal",
+    "productCode": "GT632013CR",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=46",
+    "productUrl": "https://roman.co.id/id/products/oslo-charcoal",
+    "imageUrl": "https://roman.co.id/storage/products/GT632013CR/Oslo_Charcoal_60x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "Oslo Charcoal",
+        "productCode": "GT632013CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT632013CR/Oslo_Charcoal_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/oslo-charcoal",
+        "sourceUrl": "https://roman.co.id/id/products?page=46"
+      }
+    ]
+  },
+  {
+    "slug": "padua-grigio",
+    "warehouseName": "Padua Grigio",
+    "officialName": "dPadua Grigio",
+    "productCode": "G337255",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=28",
+    "productUrl": "https://roman.co.id/id/products/dpadua-grigio",
+    "imageUrl": "https://roman.co.id/storage/products/G337255/dPadua_Grigio_30x30_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dPadua Grigio",
+        "productCode": "G337255",
+        "imageUrl": "https://roman.co.id/storage/products/G337255/dPadua_Grigio_30x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dpadua-grigio",
+        "sourceUrl": "https://roman.co.id/id/products?page=28"
+      }
+    ]
+  },
+  {
+    "slug": "piccadilly-taupe",
+    "warehouseName": "Piccadilly Taupe",
+    "officialName": "dPiccadilly Taupe",
+    "productCode": "GT602058R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=30",
+    "productUrl": "https://roman.co.id/id/products/dpiccadilly-taupe",
+    "imageUrl": "https://roman.co.id/storage/products/GT602058R/dPiccadilly_Taupe_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dPiccadilly Taupe",
+        "productCode": "GT602058R",
+        "imageUrl": "https://roman.co.id/storage/products/GT602058R/dPiccadilly_Taupe_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dpiccadilly-taupe",
+        "sourceUrl": "https://roman.co.id/id/products?page=30"
+      }
+    ]
+  },
+  {
+    "slug": "poplar-beige",
+    "warehouseName": "Poplar Beige",
+    "officialName": "dPoplar Beige",
+    "productCode": "GT602266R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=30",
+    "productUrl": "https://roman.co.id/id/products/dpoplar-beige",
+    "imageUrl": "https://roman.co.id/storage/products/GT602266R/dPoplar_Beige_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dPoplar Beige",
+        "productCode": "GT602266R",
+        "imageUrl": "https://roman.co.id/storage/products/GT602266R/dPoplar_Beige_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dpoplar-beige",
+        "sourceUrl": "https://roman.co.id/id/products?page=30"
+      }
+    ]
+  },
+  {
+    "slug": "pozlana-dark",
+    "warehouseName": "Pozlana Dark",
+    "officialName": "dPozlana Dark",
+    "productCode": "GT602518R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=31",
+    "productUrl": "https://roman.co.id/id/products/dpozlana-dark",
+    "imageUrl": "https://roman.co.id/storage/products/GT602518R/dPozlana_Dark_60X60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dPozlana Dark",
+        "productCode": "GT602518R",
+        "imageUrl": "https://roman.co.id/storage/products/GT602518R/dPozlana_Dark_60X60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dpozlana-dark",
+        "sourceUrl": "https://roman.co.id/id/products?page=31"
+      }
+    ]
+  },
+  {
+    "slug": "randers-charcoal",
+    "warehouseName": "Randers Charcoal",
+    "officialName": "dRanders Charcoal",
+    "productCode": "GT605534R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=32",
+    "productUrl": "https://roman.co.id/id/products/dranders-charcoal",
+    "imageUrl": "https://roman.co.id/storage/products/GT605534R/dRanders_Charcoal_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dRanders Charcoal",
+        "productCode": "GT605534R",
+        "imageUrl": "https://roman.co.id/storage/products/GT605534R/dRanders_Charcoal_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dranders-charcoal",
+        "sourceUrl": "https://roman.co.id/id/products?page=32"
+      }
+    ]
+  },
+  {
+    "slug": "randers-grey",
+    "warehouseName": "Randers Grey",
+    "officialName": "dRanders Grey",
+    "productCode": "GT605533R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=32",
+    "productUrl": "https://roman.co.id/id/products/dranders-grey",
+    "imageUrl": "https://roman.co.id/storage/products/GT605533R/dRanders_Grey_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dRanders Grey",
+        "productCode": "GT605533R",
+        "imageUrl": "https://roman.co.id/storage/products/GT605533R/dRanders_Grey_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dranders-grey",
+        "sourceUrl": "https://roman.co.id/id/products?page=32"
+      }
+    ]
+  },
+  {
+    "slug": "ravelin-mountain",
+    "warehouseName": "Ravelin Mountain",
+    "officialName": "dRavelin Mountain",
+    "productCode": "GL638068",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=32",
+    "productUrl": "https://roman.co.id/id/products/dravelin-mountain",
+    "imageUrl": "https://roman.co.id/storage/products/GL638068/dRavelin_Mountain_30x60_Kepingan.png",
+    "variants": [
+      {
+        "officialName": "dRavelin Mountain",
+        "productCode": "GL638068",
+        "imageUrl": "https://roman.co.id/storage/products/GL638068/dRavelin_Mountain_30x60_Kepingan.png",
+        "productUrl": "https://roman.co.id/id/products/dravelin-mountain",
+        "sourceUrl": "https://roman.co.id/id/products?page=32"
+      }
+    ]
+  },
+  {
+    "slug": "ritz-bone",
+    "warehouseName": "Ritz Bone",
+    "officialName": "dRitz Bone",
+    "productCode": "GT609756FR",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=33",
+    "productUrl": "https://roman.co.id/id/products/dritz-bone",
+    "imageUrl": "https://roman.co.id/storage/products/GT609756FR/dRitz_Bone_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dRitz Bone",
+        "productCode": "GT609756FR",
+        "imageUrl": "https://roman.co.id/storage/products/GT609756FR/dRitz_Bone_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dritz-bone",
+        "sourceUrl": "https://roman.co.id/id/products?page=33"
+      }
+    ]
+  },
+  {
+    "slug": "rovere-rosato",
+    "warehouseName": "Rovere Rosato",
+    "officialName": "dRovere Rosato",
+    "productCode": "GT612223R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=34",
+    "productUrl": "https://roman.co.id/id/products/drovere-rosato",
+    "imageUrl": "https://roman.co.id/storage/products/GT612223R/dRovere_Rosato_60x15_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dRovere Rosato",
+        "productCode": "GT612223R",
+        "imageUrl": "https://roman.co.id/storage/products/GT612223R/dRovere_Rosato_60x15_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/drovere-rosato",
+        "sourceUrl": "https://roman.co.id/id/products?page=34"
+      }
+    ]
+  },
+  {
+    "slug": "spezia-perla",
+    "warehouseName": "Spezia Perla",
+    "officialName": "dSpezia Perla",
+    "productCode": "GT602550R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=36",
+    "productUrl": "https://roman.co.id/id/products/dspezia-perla",
+    "imageUrl": "https://roman.co.id/storage/products/GT602550R/dSpezia_Perla_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dSpezia Perla",
+        "productCode": "GT602550R",
+        "imageUrl": "https://roman.co.id/storage/products/GT602550R/dSpezia_Perla_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dspezia-perla",
+        "sourceUrl": "https://roman.co.id/id/products?page=36"
+      }
+    ]
+  },
+  {
+    "slug": "stanford-charcoal",
+    "warehouseName": "Stanford Charcoal",
+    "officialName": "dStanford Charcoal",
+    "productCode": "GT602141CR",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=36",
+    "productUrl": "https://roman.co.id/id/products/dstanford-charcoal",
+    "imageUrl": "https://roman.co.id/storage/products/GT602141CR/dStanford_Charcoal_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dStanford Charcoal",
+        "productCode": "GT602141CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT602141CR/dStanford_Charcoal_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dstanford-charcoal",
+        "sourceUrl": "https://roman.co.id/id/products?page=36"
+      },
+      {
+        "officialName": "dStanford Charcoal",
+        "productCode": "GT632141CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT632141CR/dStanford_Charcoal_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dstanford-charcoal-2",
+        "sourceUrl": "https://roman.co.id/id/products?page=36"
+      }
+    ]
+  },
+  {
+    "slug": "stanford-perla",
+    "warehouseName": "Stanford Perla",
+    "officialName": "dStanford Perla",
+    "productCode": "GT602139CR",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=37",
+    "productUrl": "https://roman.co.id/id/products/dstanford-perla",
+    "imageUrl": "https://roman.co.id/storage/products/GT602139CR/dStanford_Perla_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dStanford Perla",
+        "productCode": "GT602139CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT602139CR/dStanford_Perla_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dstanford-perla",
+        "sourceUrl": "https://roman.co.id/id/products?page=37"
+      },
+      {
+        "officialName": "dStanford Perla",
+        "productCode": "GT632139CR",
+        "imageUrl": "https://roman.co.id/storage/products/GT632139CR/dStanford_Perla_60x30_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dstanford-perla-2",
+        "sourceUrl": "https://roman.co.id/id/products?page=37"
+      }
+    ]
+  },
+  {
+    "slug": "tectona-walnut",
+    "warehouseName": "Tectona Walnut",
+    "officialName": "dTectona Walnut",
+    "productCode": "GT615528R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=38",
+    "productUrl": "https://roman.co.id/id/products/dtectona-walnut",
+    "imageUrl": "https://roman.co.id/storage/products/GT615528R/dTectona_Walnut_60x15_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dTectona Walnut",
+        "productCode": "GT615528R",
+        "imageUrl": "https://roman.co.id/storage/products/GT615528R/dTectona_Walnut_60x15_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dtectona-walnut",
+        "sourceUrl": "https://roman.co.id/id/products?page=38"
+      }
+    ]
+  },
+  {
+    "slug": "travessa-cube",
+    "warehouseName": "Travessa Cube",
+    "officialName": "dTravessa Cube",
+    "productCode": "GH348070",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=40",
+    "productUrl": "https://roman.co.id/id/products/dtravessa-cube",
+    "imageUrl": "https://roman.co.id/storage/products/GH348070/dTravessa_Cube_34x39_Kepingan.png",
+    "variants": [
+      {
+        "officialName": "dTravessa Cube",
+        "productCode": "GH348070",
+        "imageUrl": "https://roman.co.id/storage/products/GH348070/dTravessa_Cube_34x39_Kepingan.png",
+        "productUrl": "https://roman.co.id/id/products/dtravessa-cube",
+        "sourceUrl": "https://roman.co.id/id/products?page=40"
+      }
+    ]
+  },
+  {
+    "slug": "vancouver-bone",
+    "warehouseName": "Vancouver Bone",
+    "officialName": "dVancouver Bone",
+    "productCode": "GT602145R",
+    "family": "unclassified",
+    "category": null,
+    "sourceUrl": "https://roman.co.id/id/products?page=42",
+    "productUrl": "https://roman.co.id/id/products/dvancouver-bone",
+    "imageUrl": "https://roman.co.id/storage/products/GT602145R/dVancouver_Bone_60x60_Kepingan.jpg",
+    "variants": [
+      {
+        "officialName": "dVancouver Bone",
+        "productCode": "GT602145R",
+        "imageUrl": "https://roman.co.id/storage/products/GT602145R/dVancouver_Bone_60x60_Kepingan.jpg",
+        "productUrl": "https://roman.co.id/id/products/dvancouver-bone",
+        "sourceUrl": "https://roman.co.id/id/products?page=42"
+      }
+    ]
+  }
+]

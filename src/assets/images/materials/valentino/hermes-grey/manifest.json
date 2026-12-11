@@ -1,0 +1,65 @@
+[
+  {
+    "id": "hermes-grey-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Hermes Grey installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FJXd9obPlQT47XC8yEDv5bbsUnqkndO69xEWSokHY.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Hermes Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FafZbRPTCTu9peuayKYZvG8oaY8IYrBBufz2dM9VU.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Hermes Grey slab 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fgoa7m9G130gVBamZMdnWFTRJpcCeuIEDS4pCQ3y8.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Hermes Grey slab 80 X 80 CM | 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F9GjJlihIeJktoexO1sR8sSe8JX0U5mbKYZxT2TI9.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Hermes Grey slab 80 X 80 CM | 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F9O3PJkIobLFeOhYBOVQdRoFHeGETZDAqBXsnjveR.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Hermes Grey slab 80 X 80 CM | 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FuiuSmt6GFG9MGFXt9Ojxav1TscP8EnvfAVjh9MMT.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Hermes Grey slab 80 X 80 CM | 60 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FACkG4eRWOTM4BtOoplDKLHJeBNc5lJRXoNoZXIhu.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Hermes Grey slab 80 X 80 CM | 60 X 60 CM 6",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FyMAiApxq0drBh8QOcpHdHjJPIpIBwHPIAbLU6r5K.jpg&w=3840&q=75"
+  },
+  {
+    "id": "hermes-grey-pattern-7",
+    "filename": "pattern-07.webp",
+    "type": "pattern",
+    "alt": "Hermes Grey slab 80 X 80 CM | 60 X 60 CM 7",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fn3hnVPjCDjomVpl0gq98BUhFUKn9xZFW71P4xJOi.jpg&w=3840&q=75"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "total": 44,
+  "success": 44,
+  "review": [],
+  "pending": [],
+  "families": {
+    "Roman Classic": 4,
+    "Roman Granit": 37,
+    "Special Product": 3
+  },
+  "designs": {
+    "Stone": 20,
+    "Pattern": 2,
+    "Cement": 6,
+    "Wood": 9,
+    "Terracotta": 1,
+    "Marble": 1,
+    "Salt & Pepper": 2,
+    "Terrazzo": 3
+  }
+}

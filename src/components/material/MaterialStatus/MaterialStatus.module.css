@@ -1,0 +1,42 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 7px;
+
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+.available {
+  color: var(--color-success);
+}
+
+.low-stock {
+  color: var(--color-warning);
+}
+
+.borrowed,
+.in-transit {
+  color: var(--color-info);
+}
+
+.unavailable {
+  color: var(--color-danger);
+}
+
+.not-checked {
+  color: var(--color-text-secondary);
+}

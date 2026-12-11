@@ -1,0 +1,23 @@
+[
+  {
+    "id": "flusso-beige-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Flusso Beige",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FHJRRVEkF3wqNlqbFp5Nu5Wrl5k63UFbqr43GSc1h.jpg&w=3840&q=75"
+  },
+  {
+    "id": "flusso-beige-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Flusso Beige slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FEBP5337NjEKpLLYfwCI56jVamscvchh7cgFSx9xY.jpg&w=3840&q=75"
+  },
+  {
+    "id": "flusso-beige-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Flusso Beige slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F99Hw8M952lopDgM3vbYyxwLYjgeZdafxKX0zKJ1I.jpg&w=3840&q=75"
+  }
+]

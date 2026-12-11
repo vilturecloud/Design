@@ -1,0 +1,51 @@
+[
+  {
+    "id": "veneto-cenere-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Veneto Cenere",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FtPiICCnZI2z712jo7qpKluaL4iUGTpf8gHqt7qtp.jpg&w=3840&q=75"
+  },
+  {
+    "id": "veneto-cenere-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Veneto Cenere slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FMcIBhuATh9cTwiHkh6j2ylq3XDYGsYuIVn8je8sA.png&w=3840&q=75"
+  },
+  {
+    "id": "veneto-cenere-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Veneto Cenere slab 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F8clzCvAoEE9ubGuCgpOsEmxg97THkSsRVTHp8DJU.png&w=3840&q=75"
+  },
+  {
+    "id": "veneto-cenere-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Veneto Cenere slab 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FIxlSjujutLdP4xBIvhLcy0fQBUbfRrMISNlLSfCa.png&w=3840&q=75"
+  },
+  {
+    "id": "veneto-cenere-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Veneto Cenere slab 120 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FkziFLWc1G6eOrXN97dKG53IV4e5ubVQRDp8j4EsZ.png&w=3840&q=75"
+  },
+  {
+    "id": "veneto-cenere-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Veneto Cenere slab 120 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F7S5jKdCMNMHstPfXFzZGVxlYpku0b96hyQlhSIBr.png&w=3840&q=75"
+  },
+  {
+    "id": "veneto-cenere-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Veneto Cenere slab 120 X 60 CM 6",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FPgQD478YlcBgsP96mGbnz5Nirl6mPfpcwQJz2uge.png&w=3840&q=75"
+  }
+]

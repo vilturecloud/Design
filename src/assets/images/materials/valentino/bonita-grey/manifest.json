@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bonita-grey-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Bonita Grey installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FLdqDqgSwadEHv6DJiGlSYm4L0zgrA7GxdWjMRlpR.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bonita-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Bonita Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FZu90UUNwJql9XSiuMm5UYXlyIBnZ2OLz9vpyxuhr.jpg&w=3840&q=75"
+  },
+  {
+    "id": "bonita-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Bonita Grey slab 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F9veCNEtihpzxBVsUi8sAxj1LmRzMBx5N26wxG1lg.webp&w=3840&q=75"
+  },
+  {
+    "id": "bonita-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Bonita Grey slab 80 X 80 CM | 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FtPHbDJUOue7adiT2UuxFx9PQDuWA4oqbO4HzFe9c.webp&w=3840&q=75"
+  },
+  {
+    "id": "bonita-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Bonita Grey slab 80 X 80 CM | 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FiU94E2omaPSWuyzAcP9gq46XCRh5VMRCpQyATiQK.webp&w=3840&q=75"
+  }
+]

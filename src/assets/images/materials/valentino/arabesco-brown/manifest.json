@@ -1,0 +1,44 @@
+[
+  {
+    "id": "arabesco-brown-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Arabesco Brown installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FQm0cq6B2Xv7bHgSenkU4OcGeTRLlu2p652hOuBiI.webp&w=3840&q=75"
+  },
+  {
+    "id": "arabesco-brown-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Arabesco Brown",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FVdsjZVflr5TK93irfy6zJGVPZNWRRCCCWjdjTgFy.jpg&w=3840&q=75"
+  },
+  {
+    "id": "arabesco-brown-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Arabesco Brown slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FtrulRwcCWjuYmXhvnLm7F2dFsb0gilV9N4nYsnVn.jpg&w=3840&q=75"
+  },
+  {
+    "id": "arabesco-brown-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Arabesco Brown slab 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FI6KJkNwRHOhZxdYJJeB1Hk9bE3atVMejFWS790PY.jpg&w=3840&q=75"
+  },
+  {
+    "id": "arabesco-brown-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Arabesco Brown slab 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FKXGUkUQuClbuEBhReK3eLba1pjEctIO08AADya8O.jpg&w=3840&q=75"
+  },
+  {
+    "id": "arabesco-brown-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Arabesco Brown slab 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fm4XBfa5o5U7YbisAKhr7dBsLufeTaszRquI9qHqs.jpg&w=3840&q=75"
+  }
+]

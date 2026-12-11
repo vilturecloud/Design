@@ -1,0 +1,44 @@
+[
+  {
+    "id": "volta-grey-rust-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Volta Grey Rust",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FHGeFWNgjE1TUp3xl3S2SsEgTNAZQAvUYREHikfo0.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-grey-rust-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Volta Grey Rust slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FjbTqoZ0gt6bI1po35dh9tHfmFybO7ZjSofY6iMxq.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-grey-rust-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Volta Grey Rust slab 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FARwOW9GLsxO8C0BYRJkzdgKF6B6Bsc6G9hYg4jcu.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-grey-rust-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Volta Grey Rust slab 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FoPJixsJfveofgRnIgsXP7k43luPpPIx08rJLweWd.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-grey-rust-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Volta Grey Rust slab 120 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FCiKF9RJEajGpgjBbiyKwMrGUc21qP1AxuA7JDF9x.jpg&w=3840&q=75"
+  },
+  {
+    "id": "volta-grey-rust-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Volta Grey Rust slab 120 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FC0tQt48epAUERc9scMUu7aWNdz86xd0F9CJawzWI.jpg&w=3840&q=75"
+  }
+]

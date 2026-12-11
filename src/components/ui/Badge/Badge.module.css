@@ -1,0 +1,41 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 7px;
+
+  font-size: var(--font-xs);
+  font-weight: 500;
+
+  white-space: nowrap;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+
+  background-color: currentColor;
+  border-radius: 50%;
+
+  flex-shrink: 0;
+}
+
+.available {
+  color: var(--color-success);
+}
+
+.low-stock {
+  color: var(--color-warning);
+}
+
+.borrowed {
+  color: var(--color-info);
+}
+
+.in-transit {
+  color: var(--color-text-secondary);
+}
+
+.unavailable {
+  color: var(--color-danger);
+}

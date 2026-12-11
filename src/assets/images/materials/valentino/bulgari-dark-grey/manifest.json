@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bulgari-dark-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Bulgari Dark Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FIiq9Lo17C1diEzSnzc56QDl0SBA2q1jQ6omqFJFx.png&w=3840&q=75"
+  },
+  {
+    "id": "bulgari-dark-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Bulgari Dark Grey slab 100 X 100 CM | 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FDbgqDXQprRmBH0fcR0PoSOpMEyS4mVhQyKoaqiSY.png&w=3840&q=75"
+  },
+  {
+    "id": "bulgari-dark-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Bulgari Dark Grey slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fd4mpQFnJdkvR7IPKulhktllPlPylWOaD5Hg9Y2lP.png&w=3840&q=75"
+  }
+]

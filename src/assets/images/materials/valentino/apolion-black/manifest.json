@@ -1,0 +1,23 @@
+[
+  {
+    "id": "apolion-black-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Apolion Black",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F3jMQbiBJj0fKl6BPOlotOs9Cr6AKAqCnq2PP2Rta.jpg&w=3840&q=75"
+  },
+  {
+    "id": "apolion-black-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Apolion Black slab 100 X 100 CM | 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FT7XL88EFOxo09yisrHDo8V8P0hQJHkQnPxsPY6Lm.jpg&w=3840&q=75"
+  },
+  {
+    "id": "apolion-black-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Apolion Black slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FMJ2l4qWaHTksbmNPLUDFKdRRzM7jEq5iPzmJfP2h.jpg&w=3840&q=75"
+  }
+]

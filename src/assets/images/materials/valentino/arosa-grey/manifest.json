@@ -1,0 +1,72 @@
+[
+  {
+    "id": "arosa-grey-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Arosa Grey installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fmajpk9Aq9Y4DIoqyifAeh1Ss06kr0AbPsuPPjcnC.jpg&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Arosa Grey",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F8bbrpjNzyq9wNO44JenSLDK1p8cqy4B1uDmEeghS.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 100 X 100 CM | 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FqN9SZoYWtQ49DvfBeQMmK9Kc0mjNROr8L8sKb1s9.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 100 X 100 CM | 80 X 80 CM | 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FffYToUi2wAiBxreK6je7MzyEWhPU9jWzJKKQmQoP.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 100 X 100 CM | 80 X 80 CM | 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FUQwjtdO8hyOogm4LTcNTX2m2B7Otcu8QayRrgjNJ.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 100 X 100 CM | 80 X 80 CM | 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FjFY5eYoP2ZrsD4VVkiiX9Uc6YfpDEoz6o3RfA60X.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 120 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FwwdQzotl2jBlfo9fNSnsBXvuxVAa2T3DL14rhWSu.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 120 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FEw7iRVL1bPrcmhJM1tzinrrh1Vd96RLslYfNPgQx.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-7",
+    "filename": "pattern-07.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 120 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FH0NgNULWPF22QEl3cBjaMUsrM8xsI3RyB5QrSc2S.png&w=3840&q=75"
+  },
+  {
+    "id": "arosa-grey-pattern-8",
+    "filename": "pattern-08.webp",
+    "type": "pattern",
+    "alt": "Arosa Grey slab 120 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FQZlb0HxHe3HrggXwGCE10X17iuPvUnF8el8T3XQi.png&w=3840&q=75"
+  }
+]

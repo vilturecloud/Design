@@ -1,0 +1,72 @@
+:root {
+  /* Typography */
+  --font-primary: 'Inter', sans-serif;
+  --font-display: 'Bodoni Moda', serif;
+
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-base: 1rem;
+  --font-lg: 1.125rem;
+  --font-xl: 1.25rem;
+  --font-2xl: 1.5rem;
+  --font-3xl: 2rem;
+  --font-4xl: 3rem;
+
+  --tracking-tight: -0.06em;
+  --tracking-normal: -0.02em;
+  --tracking-wide: 0.15em;
+  --tracking-editorial: 0.3em;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* Sharp Corner System */
+  --radius-none: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --container-width: 1600px;
+  --page-padding: clamp(20px, 5vw, 80px);
+
+  --navbar-height: 68px;
+  --navbar-offset: 20px;
+  --navbar-width: 1440px;
+
+  --section-spacing: clamp(64px, 10vw, 160px);
+
+  /* Borders */
+  --border-width: 1px;
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 600ms;
+  --duration-cinematic: 1200ms;
+
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-reveal: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* Layers */
+  --z-navbar: 100;
+  --z-dropdown: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+  --z-intro: 9999;
+}

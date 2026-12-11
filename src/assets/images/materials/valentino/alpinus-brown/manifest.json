@@ -1,0 +1,58 @@
+[
+  {
+    "id": "alpinus-brown-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Alpinus Brown installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FNhUmVsmFUcBqWF0wGIX1KbRAj8EUhBQRsmnmBOIv.jpg&w=3840&q=75"
+  },
+  {
+    "id": "alpinus-brown-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Alpinus Brown",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2Fw1TolBOIkIPhjbBNIPLmKEGEXAjBut90XxdwDkox.jpg&w=3840&q=75"
+  },
+  {
+    "id": "alpinus-brown-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Alpinus Brown slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fbn96lmxxpjE4WZoZkCfndeoIGQHJrTBONEgqIx8e.jpg&w=3840&q=75"
+  },
+  {
+    "id": "alpinus-brown-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Alpinus Brown slab 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FOyVs8oxZ3ALJDOtybwjYReDQoGXTgAQxgu4bnl9d.jpg&w=3840&q=75"
+  },
+  {
+    "id": "alpinus-brown-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Alpinus Brown slab 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FQnNyPpKoOLGkGFcKtoem5yiitcVAGtz2OWqU02pE.jpg&w=3840&q=75"
+  },
+  {
+    "id": "alpinus-brown-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Alpinus Brown slab 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2Fe4NLP4nLxWjWqGjyRf3Cb2a6QBd0vU0Aead7rQdJ.jpg&w=3840&q=75"
+  },
+  {
+    "id": "alpinus-brown-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Alpinus Brown slab 60 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FmZx0xQbHQ3UV5UUTGgMjzNYlkclwaejyEZXf9qvK.jpg&w=3840&q=75"
+  },
+  {
+    "id": "alpinus-brown-pattern-6",
+    "filename": "pattern-06.webp",
+    "type": "pattern",
+    "alt": "Alpinus Brown slab 60 X 60 CM 6",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FJtMiZepxKWHlHsQNdruKpT4FdKyYV0hQ4pov50I0.jpg&w=3840&q=75"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "blue-pearl-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Blue Pearl installed application 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F5w5VTue3Qc8U3VsvjdqOnJcZAmp8ZA5JFbXLRI7q.jpg&w=3840&q=75"
+  },
+  {
+    "id": "blue-pearl-application-2",
+    "filename": "application-02.webp",
+    "type": "application",
+    "alt": "Blue Pearl installed application 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FRvTJawLMZz5e1sND6gGbKhUKPy8APusvGztez81Z.jpg&w=3840&q=75"
+  },
+  {
+    "id": "blue-pearl-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Blue Pearl",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2F6JgM3ttQW3H8W7BqpDxUssxB3xNfXN8K2wDp1lTi.webp&w=3840&q=75"
+  },
+  {
+    "id": "blue-pearl-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Blue Pearl slab 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FSTlQWAJv36fZuURk4LW4FOn4i0eQO12ScR4QAGru.webp&w=3840&q=75"
+  }
+]

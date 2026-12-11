@@ -1,0 +1,51 @@
+[
+  {
+    "id": "marmer-italiana-application-1",
+    "filename": "application-01.webp",
+    "type": "application",
+    "alt": "Marmer Italiana installed application",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FDpzV6OWD9C0NSEjj4FjWLxnE6GuVfiItJdmwZFvi.jpg&w=3840&q=75"
+  },
+  {
+    "id": "marmer-italiana-product-1",
+    "filename": "product.webp",
+    "type": "product",
+    "alt": "Marmer Italiana",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimage%2FWGSyQnEI2K4uCK2k4IriWIonOKsezZBVswszsFXq.jpg&w=3840&q=75"
+  },
+  {
+    "id": "marmer-italiana-pattern-1",
+    "filename": "pattern-01.webp",
+    "type": "pattern",
+    "alt": "Marmer Italiana slab 80 X 80 CM | 60 X 60 CM 1",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FDjYm1T63Lw5mtD3M74jltM1ZDLYiAxe1iPMuJ6et.jpg&w=3840&q=75"
+  },
+  {
+    "id": "marmer-italiana-pattern-2",
+    "filename": "pattern-02.webp",
+    "type": "pattern",
+    "alt": "Marmer Italiana slab 80 X 80 CM | 60 X 60 CM 2",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F56Fk7VLQQCcmJKjZ2Bt4h61xafU7ufcMjR21XgNg.jpg&w=3840&q=75"
+  },
+  {
+    "id": "marmer-italiana-pattern-3",
+    "filename": "pattern-03.webp",
+    "type": "pattern",
+    "alt": "Marmer Italiana slab 80 X 80 CM | 60 X 60 CM 3",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FfC7yerYZ3PjuhnPLQ2ppebHa5uaOQCTRMN2HSi4o.jpg&w=3840&q=75"
+  },
+  {
+    "id": "marmer-italiana-pattern-4",
+    "filename": "pattern-04.webp",
+    "type": "pattern",
+    "alt": "Marmer Italiana slab 80 X 80 CM | 60 X 60 CM 4",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2FDYFW1Df8mozYzceOgzo3RzHGTWJc5MuZfJ5cIYlz.jpg&w=3840&q=75"
+  },
+  {
+    "id": "marmer-italiana-pattern-5",
+    "filename": "pattern-05.webp",
+    "type": "pattern",
+    "alt": "Marmer Italiana slab 80 X 80 CM | 60 X 60 CM 5",
+    "sourceUrl": "https://www.valentinogroup.id/_next/image?url=https%3A%2F%2Fcms.valentinogroup.id%2Fstorage%2Fproducts%2Fimages%2F4l0vVVpGbeKDRlbx8WSKT42bKHLLV2BHCEcYFtm9.jpg&w=3840&q=75"
+  }
+]

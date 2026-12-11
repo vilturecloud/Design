@@ -1,0 +1,1125 @@
+[
+  {
+    "slug": "aguilar-machiato",
+    "warehouseName": "Aguilar Machiato",
+    "officialName": "dAguilar Machiato",
+    "productCode": "G447260",
+    "family": "ceramic",
+    "familyLabel": "Roman Classic",
+    "design": "Stone",
+    "collection": "dAguilar",
+    "color": "Other Color",
+    "surface": "Matt",
+    "size": "40x40",
+    "dimensions": {
+      "width": 400.0,
+      "height": 400.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V2",
+    "slipResistance": "P1",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/daguilar-machiato"
+  },
+  {
+    "slug": "antica-ornament",
+    "warehouseName": "Antica Ornament",
+    "officialName": "dAntica Ornament",
+    "productCode": "GTA332720R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Pattern",
+    "collection": "dAntica",
+    "color": "Multi Color",
+    "surface": "Matt",
+    "size": "30x30",
+    "dimensions": {
+      "width": 300.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V4",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dantica-ornament"
+  },
+  {
+    "slug": "archaic-grigio",
+    "warehouseName": "Archaic Grigio",
+    "officialName": "dArchaic Grigio",
+    "productCode": "GT1262559R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Cement",
+    "collection": "dArchaic",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "120x60",
+    "dimensions": {
+      "width": 1200.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Soft Glow"
+    ],
+    "faceVariation": "V3",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/darchaic-grigio"
+  },
+  {
+    "slug": "bangka-fossil",
+    "warehouseName": "Bangka Fossil",
+    "officialName": "dBangka Fossil",
+    "productCode": "GL638077",
+    "family": "special",
+    "familyLabel": "Special Product",
+    "design": "Stone",
+    "collection": "dBangka",
+    "color": "Multi Color",
+    "surface": "Structured Matt",
+    "size": "30x60",
+    "dimensions": {
+      "width": 300.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip",
+      "Interlok"
+    ],
+    "faceVariation": "V3",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dbangka-fossil"
+  },
+  {
+    "slug": "bangka-grey",
+    "warehouseName": "Bangka Grey",
+    "officialName": "dBangka Grey",
+    "productCode": "GL638076",
+    "family": "special",
+    "familyLabel": "Special Product",
+    "design": "Stone",
+    "collection": "dBangka",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "30x60",
+    "dimensions": {
+      "width": 300.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip",
+      "Interlok"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dbangka-grey"
+  },
+  {
+    "slug": "blizzard-avorio",
+    "warehouseName": "Blizzard Avorio",
+    "officialName": "dBlizzard Avorio",
+    "productCode": "GT632402R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dBlizzard",
+    "color": "Other Color",
+    "surface": "Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dblizzard-avorio"
+  },
+  {
+    "slug": "blizzard-grigio",
+    "warehouseName": "Blizzard Grigio",
+    "officialName": "dBlizzard Grigio",
+    "productCode": "GT632401R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dBlizzard",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dblizzard-grigio"
+  },
+  {
+    "slug": "blizzard-perla",
+    "warehouseName": "Blizzard Perla",
+    "officialName": "dBlizzard Perla",
+    "productCode": "GT632400R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dBlizzard",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dblizzard-perla"
+  },
+  {
+    "slug": "castellum-grigio",
+    "warehouseName": "Castellum Grigio",
+    "officialName": "dCastellum Grigio",
+    "productCode": "GT632453R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dCastellum",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dcastellum-grigio"
+  },
+  {
+    "slug": "castellum-perla",
+    "warehouseName": "Castellum Perla",
+    "officialName": "dCastellum Perla",
+    "productCode": "GT632451R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dCastellum",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dcastellum-perla"
+  },
+  {
+    "slug": "ceylon-pine",
+    "warehouseName": "Ceylon Pine",
+    "officialName": "dCeylon Pine",
+    "productCode": "GT603002R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dCeylon",
+    "color": "Beige",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Special Relief"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dceylon-pine"
+  },
+  {
+    "slug": "concreto-charcoal",
+    "warehouseName": "Concreto Charcoal",
+    "officialName": "dConcreto Charcoal",
+    "productCode": "GT1262004R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Cement",
+    "collection": "dConcreto",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "120x60",
+    "dimensions": {
+      "width": 1200.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V3",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dconcreto-charcoal"
+  },
+  {
+    "slug": "crenata-maple",
+    "warehouseName": "Crenata Maple",
+    "officialName": "dCrenata Maple",
+    "productCode": "GT1225516R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dCrenata",
+    "color": "Brown",
+    "surface": "Structured Matt",
+    "size": "120x20",
+    "dimensions": {
+      "width": 1200.0,
+      "height": 200.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dcrenata-maple"
+  },
+  {
+    "slug": "faenza-terra",
+    "warehouseName": "Faenza Terra",
+    "officialName": "Faenza Terra",
+    "productCode": "G330504",
+    "family": "ceramic",
+    "familyLabel": "Roman Classic",
+    "design": "Terracotta",
+    "collection": "Faenza",
+    "color": "Brown",
+    "surface": "Matt",
+    "size": "30x30",
+    "dimensions": {
+      "width": 300.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V1",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI III",
+    "sourceUrl": "https://roman.co.id/id/products/faenza-terra"
+  },
+  {
+    "slug": "fingal-charcoal",
+    "warehouseName": "Fingal Charcoal",
+    "officialName": "dFingal Charcoal",
+    "productCode": "GT605557CR",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dFingal",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dfingal-charcoal"
+  },
+  {
+    "slug": "gaudy-forte",
+    "warehouseName": "Gaudy Forte",
+    "officialName": "dGaudy Forte",
+    "productCode": "GTA332730R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Pattern",
+    "collection": "dGaudy",
+    "color": "Multi Color",
+    "surface": "Matt",
+    "size": "30x30",
+    "dimensions": {
+      "width": 300.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V1",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dgaudy-forte"
+  },
+  {
+    "slug": "ginostra-charcoal",
+    "warehouseName": "Ginostra Charcoal",
+    "officialName": "dGinostra Charcoal",
+    "productCode": "GT635525R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dGinostra",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dginostra-charcoal"
+  },
+  {
+    "slug": "hakodate-grey",
+    "warehouseName": "Hakodate Grey",
+    "officialName": "dHakodate Grey",
+    "productCode": "GT332503R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dHakodate",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "30x30",
+    "dimensions": {
+      "width": 300.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip",
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P5",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dhakodate-grey"
+  },
+  {
+    "slug": "helsinki-bone",
+    "warehouseName": "Helsinki Bone",
+    "officialName": "dHelsinki Bone",
+    "productCode": "GT609758FR",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Marble",
+    "collection": "dHelsinki",
+    "color": "Bone",
+    "surface": "Polished Glossy",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V2",
+    "slipResistance": "P1",
+    "scratchResistance": "PEI III",
+    "sourceUrl": "https://roman.co.id/id/products/dhelsinki-bone"
+  },
+  {
+    "slug": "jati-bruno",
+    "warehouseName": "Jati Bruno",
+    "officialName": "dJati Bruno",
+    "productCode": "GT612234R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dJati",
+    "color": "Brown",
+    "surface": "Matt",
+    "size": "60x15",
+    "dimensions": {
+      "width": 600.0,
+      "height": 150.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/djati-bruno"
+  },
+  {
+    "slug": "jeju-black",
+    "warehouseName": "Jeju Black",
+    "officialName": "dJeju Black",
+    "productCode": "GT632802R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dJeju",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip",
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P3",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/djeju-black"
+  },
+  {
+    "slug": "jeju-grey",
+    "warehouseName": "Jeju Grey",
+    "officialName": "dJeju Grey",
+    "productCode": "GT632801R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dJeju",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip",
+      "Glitter"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P3",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/djeju-grey"
+  },
+  {
+    "slug": "lumber-beige",
+    "warehouseName": "Lumber Beige",
+    "officialName": "dLumber Beige",
+    "productCode": "GT615531R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dLumber",
+    "color": "Brown",
+    "surface": "Structured Matt",
+    "size": "60x15",
+    "dimensions": {
+      "width": 600.0,
+      "height": 150.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V3",
+    "slipResistance": "P5",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dlumber-beige"
+  },
+  {
+    "slug": "lumber-brown",
+    "warehouseName": "Lumber Brown",
+    "officialName": "dLumber Brown",
+    "productCode": "GT615532R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dLumber",
+    "color": "Brown",
+    "surface": "Structured Matt",
+    "size": "60x15",
+    "dimensions": {
+      "width": 600.0,
+      "height": 150.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V3",
+    "slipResistance": "P5",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dlumber-brown"
+  },
+  {
+    "slug": "maine-grigio",
+    "warehouseName": "Maine Grigio",
+    "officialName": "dMaine Grigio",
+    "productCode": "GT602428R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Salt & Pepper",
+    "collection": "dMaine",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip",
+      "Glitter"
+    ],
+    "faceVariation": "V1",
+    "slipResistance": "P3",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dmaine-grigio"
+  },
+  {
+    "slug": "melbourne-white",
+    "warehouseName": "Melbourne White",
+    "officialName": "dMelbourne White",
+    "productCode": "GT602121R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Terrazzo",
+    "collection": "dMelbourne",
+    "color": "White",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Soft Glow"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dmelbourne-white"
+  },
+  {
+    "slug": "meranti-rosato",
+    "warehouseName": "Meranti Rosato",
+    "officialName": "dMeranti Rosato",
+    "productCode": "GT612236R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dMeranti",
+    "color": "Brown",
+    "surface": "Matt",
+    "size": "60x15",
+    "dimensions": {
+      "width": 600.0,
+      "height": 150.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V3",
+    "slipResistance": "P1",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dmeranti-rosato"
+  },
+  {
+    "slug": "oslo-cenere",
+    "warehouseName": "Oslo Cenere",
+    "officialName": "Oslo Cenere",
+    "productCode": "GT632012CR",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "Oslo",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/oslo-cenere"
+  },
+  {
+    "slug": "oslo-charcoal",
+    "warehouseName": "Oslo Charcoal",
+    "officialName": "Oslo Charcoal",
+    "productCode": "GT632013CR",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "Oslo",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "60x30",
+    "dimensions": {
+      "width": 600.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/oslo-charcoal"
+  },
+  {
+    "slug": "padua-grigio",
+    "warehouseName": "Padua Grigio",
+    "officialName": "dPadua Grigio",
+    "productCode": "G337255",
+    "family": "ceramic",
+    "familyLabel": "Roman Classic",
+    "design": "Cement",
+    "collection": "dPadua",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "30x30",
+    "dimensions": {
+      "width": 300.0,
+      "height": 300.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V2",
+    "slipResistance": "P1",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dpadua-grigio"
+  },
+  {
+    "slug": "piccadilly-taupe",
+    "warehouseName": "Piccadilly Taupe",
+    "officialName": "dPiccadilly Taupe",
+    "productCode": "GT602058R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Cement",
+    "collection": "dPiccadilly",
+    "color": "Other Color",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V2",
+    "slipResistance": "P1",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dpiccadilly-taupe"
+  },
+  {
+    "slug": "poplar-beige",
+    "warehouseName": "Poplar Beige",
+    "officialName": "dPoplar Beige",
+    "productCode": "GT602266R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dPoplar",
+    "color": "Brown",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Special Relief",
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P3",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dpoplar-beige"
+  },
+  {
+    "slug": "pozlana-dark",
+    "warehouseName": "Pozlana Dark",
+    "officialName": "dPozlana Dark",
+    "productCode": "GT602518R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Cement",
+    "collection": "dPozlana",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dpozlana-dark"
+  },
+  {
+    "slug": "randers-charcoal",
+    "warehouseName": "Randers Charcoal",
+    "officialName": "dRanders Charcoal",
+    "productCode": "GT605534R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dRanders",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dranders-charcoal"
+  },
+  {
+    "slug": "randers-grey",
+    "warehouseName": "Randers Grey",
+    "officialName": "dRanders Grey",
+    "productCode": "GT605533R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dRanders",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dranders-grey"
+  },
+  {
+    "slug": "ravelin-mountain",
+    "warehouseName": "Ravelin Mountain",
+    "officialName": "dRavelin Mountain",
+    "productCode": "GL638068",
+    "family": "special",
+    "familyLabel": "Special Product",
+    "design": "Stone",
+    "collection": "dRavelin",
+    "color": "Grey",
+    "surface": "Structured Matt",
+    "size": "30x60",
+    "dimensions": {
+      "width": 300.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip",
+      "Interlok"
+    ],
+    "faceVariation": "V3",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dravelin-mountain"
+  },
+  {
+    "slug": "ritz-bone",
+    "warehouseName": "Ritz Bone",
+    "officialName": "dRitz Bone",
+    "productCode": "GT609756FR",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Salt & Pepper",
+    "collection": "dRitz",
+    "color": "Bone",
+    "surface": "Polished Glossy",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V1",
+    "slipResistance": "P1",
+    "scratchResistance": "PEI III",
+    "sourceUrl": "https://roman.co.id/id/products/dritz-bone"
+  },
+  {
+    "slug": "rovere-rosato",
+    "warehouseName": "Rovere Rosato",
+    "officialName": "dRovere Rosato",
+    "productCode": "GT612223R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dRovere",
+    "color": "Brown",
+    "surface": "Matt",
+    "size": "60x15",
+    "dimensions": {
+      "width": 600.0,
+      "height": 150.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V3",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/drovere-rosato"
+  },
+  {
+    "slug": "spezia-perla",
+    "warehouseName": "Spezia Perla",
+    "officialName": "dSpezia Perla",
+    "productCode": "GT602550R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Terrazzo",
+    "collection": "dSpezia",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Soft Glow",
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P5",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dspezia-perla"
+  },
+  {
+    "slug": "stanford-charcoal",
+    "warehouseName": "Stanford Charcoal",
+    "officialName": "dStanford Charcoal",
+    "productCode": "GT602141CR",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dStanford",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V3",
+    "slipResistance": "P3",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dstanford-charcoal"
+  },
+  {
+    "slug": "stanford-perla",
+    "warehouseName": "Stanford Perla",
+    "officialName": "dStanford Perla",
+    "productCode": "GT602139CR",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Stone",
+    "collection": "dStanford",
+    "color": "Grey",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V3",
+    "slipResistance": "P3",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dstanford-perla"
+  },
+  {
+    "slug": "tectona-walnut",
+    "warehouseName": "Tectona Walnut",
+    "officialName": "dTectona Walnut",
+    "productCode": "GT615528R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Wood",
+    "collection": "dTectona",
+    "color": "Brown",
+    "surface": "Structured Matt",
+    "size": "60x15",
+    "dimensions": {
+      "width": 600.0,
+      "height": 150.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Anti Slip"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P4",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dtectona-walnut"
+  },
+  {
+    "slug": "travessa-cube",
+    "warehouseName": "Travessa Cube",
+    "officialName": "dTravessa Cube",
+    "productCode": "GH348070",
+    "family": "ceramic",
+    "familyLabel": "Roman Classic",
+    "design": "Cement",
+    "collection": "dTravessa",
+    "color": "Multi Color",
+    "surface": "Matt",
+    "size": "34x39",
+    "dimensions": {
+      "width": 340.0,
+      "height": 390.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [],
+    "faceVariation": "V1",
+    "slipResistance": "P1",
+    "scratchResistance": "PEI III",
+    "sourceUrl": "https://roman.co.id/id/products/dtravessa-cube"
+  },
+  {
+    "slug": "vancouver-bone",
+    "warehouseName": "Vancouver Bone",
+    "officialName": "dVancouver Bone",
+    "productCode": "GT602145R",
+    "family": "romangranit",
+    "familyLabel": "Roman Granit",
+    "design": "Terrazzo",
+    "collection": "dVancouver",
+    "color": "White",
+    "surface": "Matt",
+    "size": "60x60",
+    "dimensions": {
+      "width": 600.0,
+      "height": 600.0,
+      "thickness": null,
+      "unit": "mm"
+    },
+    "features": [
+      "Soft Glow"
+    ],
+    "faceVariation": "V2",
+    "slipResistance": "P2",
+    "scratchResistance": "PEI IV",
+    "sourceUrl": "https://roman.co.id/id/products/dvancouver-bone"
+  }
+]
