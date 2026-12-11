@@ -1,0 +1,249 @@
+.page {
+  width: 100%;
+  max-width: 1920px;
+
+  min-width: 0;
+
+  margin: 0 auto;
+
+  padding: 24px var(--page-padding) 80px;
+
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding-top: 12px;
+    padding-bottom: 48px;
+  }
+}
+
+/* ========================================
+   FLOATING SURFACE CONTROLS
+   ======================================== */
+
+.workspace {
+  position: relative;
+
+  width: 100%;
+}
+
+.settingsToggle {
+  position: absolute;
+
+  right: 24px;
+  bottom: 84px;
+
+  z-index: 20;
+
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  color: var(--color-text);
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  cursor: pointer;
+}
+
+.settingsToggle:hover {
+  background: var(--color-surface-secondary);
+}
+
+.settingsToggle[aria-expanded='true'] {
+  background: var(--color-primary);
+  color: var(--color-primary-text);
+}
+
+.settingsPanel {
+  position: absolute;
+
+  right: 84px;
+  bottom: 24px;
+
+  z-index: 30;
+
+  width: min(340px, calc(100% - 108px));
+}
+
+@media (max-width: 768px) {
+  .settingsToggle {
+    right: 12px;
+    bottom: 62px;
+
+    width: 40px;
+    height: 40px;
+  }
+
+  .settingsPanel {
+    position: fixed;
+
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+
+    z-index: 1100;
+
+    width: auto;
+  }
+
+  .settingsPanel > section {
+    width: 100%;
+    max-height: 75dvh;
+  }
+}
+
+/* ========================================
+   MATERIAL COMPARISON TOOLBAR
+   ======================================== */
+
+.comparisonToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  padding: 16px 0;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.compareHint {
+  max-width: 480px;
+
+  color: var(--color-text-secondary);
+
+  font-family: var(--font-primary);
+  font-size: 11px;
+
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .comparisonToolbar {
+    gap: 12px;
+  }
+
+  .compareHint {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 480px) {
+  .comparisonToolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* ========================================
+   FINAL DESIGN WORKSPACE
+   ======================================== */
+
+.comparisonToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  padding: 16px 0;
+}
+
+.compareStatus {
+  margin: 0;
+
+  padding: 12px 0;
+
+  color: var(--color-text-secondary);
+
+  border-bottom: 1px solid var(--color-border);
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* ACTION NOTIFICATIONS */
+
+.statusRegion {
+  position: fixed;
+
+  right: 24px;
+  bottom: 24px;
+
+  z-index: 1500;
+
+  max-width: calc(100vw - 48px);
+
+  pointer-events: none;
+}
+
+.notification {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  max-width: 420px;
+
+  padding: 16px 20px;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+
+  font-size: 11px;
+  line-height: 1.6;
+
+  pointer-events: auto;
+}
+
+.notification button {
+  padding: 0 4px;
+
+  background: transparent;
+  color: var(--color-text);
+
+  border: none;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+.storageWarning {
+  color: var(--color-danger);
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .comparisonToolbar {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .statusRegion {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+
+    max-width: none;
+  }
+
+  .notification {
+    max-width: none;
+  }
+}

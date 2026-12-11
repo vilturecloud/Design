@@ -1,0 +1,304 @@
+.library {
+  width: 100%;
+  min-width: 0;
+
+  padding: 24px 0;
+}
+
+/* TOOLBAR */
+
+.toolbar {
+  display: grid;
+
+  grid-template-columns:
+    minmax(160px, 1fr)
+    minmax(180px, 2fr)
+    minmax(120px, auto)
+    auto;
+
+  align-items: center;
+
+  gap: 24px;
+
+  margin-bottom: 24px;
+}
+
+.identity {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.title {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-family: var(--font-primary);
+  font-size: 10px;
+  font-weight: 500;
+
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.count {
+  color: var(--color-text-secondary);
+
+  font-size: 10px;
+}
+
+/* SEARCH */
+
+.search {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 42px;
+
+  padding: 0 14px;
+
+  border: 1px solid var(--color-border);
+
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+}
+
+.search input {
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--color-text);
+
+  font-family: var(--font-primary);
+  font-size: 11px;
+}
+
+.search:focus-within {
+  border-color: var(--color-text);
+}
+
+/* FILTER */
+
+.brandFilter {
+  min-height: 42px;
+
+  padding: 0 14px;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  font-family: var(--font-primary);
+  font-size: 11px;
+
+  cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  display: flex;
+
+  gap: 8px;
+}
+
+.navigation button {
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  background: var(--color-surface);
+
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  cursor: pointer;
+}
+
+.navigation button:hover {
+  background: var(--color-surface-secondary);
+}
+
+/* MATERIAL TRACK */
+
+.track {
+  display: flex;
+
+  gap: 16px;
+
+  width: 100%;
+
+  padding: 4px 0 16px;
+
+  overflow-x: auto;
+
+  scroll-snap-type: x proximity;
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+.material {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  flex: 0 0 132px;
+
+  gap: 7px;
+
+  min-width: 0;
+
+  padding: 6px;
+
+  background: transparent;
+
+  border: 1px solid transparent;
+
+  color: var(--color-text);
+
+  text-align: left;
+
+  cursor: pointer;
+
+  scroll-snap-align: start;
+
+  transition: border-color 300ms ease;
+}
+
+.material:hover {
+  border-color: var(--color-border);
+}
+
+.selected {
+  border-color: var(--color-text);
+}
+
+/* MATERIAL PREVIEW */
+
+.imageFrame {
+  position: relative;
+
+  width: 100%;
+
+  aspect-ratio: 1 / 1;
+
+  overflow: hidden;
+
+  background: var(--color-surface-secondary);
+}
+
+.imageFrame img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 500ms ease;
+}
+
+.material:hover img {
+  transform: scale(1.05);
+}
+
+.check {
+  position: absolute;
+
+  top: 8px;
+  right: 8px;
+
+  display: grid;
+  place-items: center;
+
+  width: 24px;
+  height: 24px;
+
+  background: var(--color-primary);
+  color: var(--color-primary-text);
+}
+
+.brand {
+  color: var(--color-text-secondary);
+
+  font-size: 8px;
+
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.name {
+  font-family: var(--font-primary);
+
+  font-size: 10px;
+  font-weight: 400;
+
+  line-height: 1.5;
+}
+
+.empty {
+  color: var(--color-text-secondary);
+
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+  .toolbar {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .toolbar {
+    grid-template-columns:
+      minmax(0, 1fr)
+      auto;
+
+    gap: 12px;
+  }
+
+  .identity {
+    grid-column: 1 / -1;
+  }
+
+  .search {
+    grid-column: 1 / -1;
+  }
+
+  .brandFilter {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .material {
+    flex-basis: 105px;
+  }
+
+  .track {
+    gap: 10px;
+  }
+}

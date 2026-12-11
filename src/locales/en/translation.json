@@ -13,7 +13,8 @@
     "favorites": "Favorites",
     "projects": "Projects",
     "suppliers": "Suppliers",
-    "activity": "Activity History"
+    "activity": "Activity History",
+    "materialLab": "Material Lab"
   },
   "home": {
     "eyebrow": "THE MATERIAL ARCHIVE / 001",
@@ -197,5 +198,66 @@
       "locations": "Storage Locations"
     },
     "brandMonumentTitle": "{{brand}} Collection"
+  },
+  "materialLab": {
+    "nav": "Material Lab",
+    "title": "Material Lab.",
+    "eyebrow": "Design Tools",
+    "floor": "Floor",
+    "wall": "Wall",
+    "library": "Material Library",
+    "search": "Search materials...",
+    "allBrands": "All Brands",
+    "fullscreen": "Expand or minimize room view",
+    "reset": "Reset",
+    "originalSurface": "Original Surface",
+    "noMaterials": "No materials found.",
+    "renderPending": "Room visualization is being prepared.",
+    "settings": {
+      "title": "Surface Settings",
+      "dimensions": "Tile Dimensions",
+      "width": "Width",
+      "height": "Height",
+      "rotation": "Rotation",
+      "groutWidth": "Grout Width",
+      "groutColor": "Grout Color",
+      "customColor": "Custom Color",
+      "pattern": "Installation Pattern",
+      "straight": "Straight",
+      "staggered": "Staggered",
+      "close": "Close Settings",
+      "done": "Done"
+    },
+    "compare": {
+      "start": "Compare Materials",
+      "close": "Close Comparison",
+      "capture": "Capture as A",
+      "versionA": "Version A",
+      "versionB": "Version B",
+      "slider": "Material comparison slider",
+      "activeHint": "Version A is locked. Select materials to edit Version B.",
+      "inactiveHint": "Compare different material combinations in the same room."
+    },
+    "designs": {
+      "title": "Saved Designs",
+      "save": "Save Design",
+      "open": "Open Design",
+      "delete": "Delete Design",
+      "export": "Export PNG",
+      "exporting": "Exporting...",
+      "namePrompt": "Enter your design name:",
+      "empty": "No saved designs yet.",
+      "saved": "Design saved successfully.",
+      "loaded": "Design restored successfully.",
+      "deleted": "Design deleted.",
+      "exported": "PNG export is ready.",
+      "saveFailed": "Unable to update saved designs.",
+      "loadFailed": "Some room or material assets are unavailable.",
+      "exportFailed": "Unable to export the visualization.",
+      "unavailable": "Material unavailable",
+      "confirmDelete": "Delete \"{{name}}\"?",
+      "localNotice": "Design configurations are stored locally in this browser.",
+      "storageError": "Local storage is unavailable or contains invalid data."
+    }
   }
 }

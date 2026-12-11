@@ -13,7 +13,8 @@
     "favorites": "Favorit",
     "projects": "Proyek",
     "suppliers": "Pemasok",
-    "activity": "Riwayat Aktivitas"
+    "activity": "Riwayat Aktivitas",
+    "materialLab": "Material Lab"
   },
   "home": {
     "eyebrow": "ARSIP MATERIAL / 001",
@@ -194,5 +195,66 @@
       "locations": "Lokasi Penyimpanan"
     },
     "brandMonumentTitle": "Koleksi {{brand}}"
+  },
+  "materialLab": {
+    "nav": "Material Lab",
+    "title": "Material Lab.",
+    "eyebrow": "Alat Desain",
+    "floor": "Lantai",
+    "wall": "Dinding",
+    "library": "Pustaka Material",
+    "search": "Cari material...",
+    "allBrands": "Semua Merek",
+    "fullscreen": "Perbesar atau perkecil tampilan ruangan",
+    "reset": "Atur Ulang",
+    "originalSurface": "Permukaan Asli",
+    "noMaterials": "Material tidak ditemukan.",
+    "renderPending": "Visualisasi ruangan sedang disiapkan.",
+    "settings": {
+      "title": "Pengaturan Permukaan",
+      "dimensions": "Ukuran Keramik",
+      "width": "Lebar",
+      "height": "Panjang",
+      "rotation": "Rotasi",
+      "groutWidth": "Lebar Nat",
+      "groutColor": "Warna Nat",
+      "customColor": "Warna Kustom",
+      "pattern": "Pola Pemasangan",
+      "straight": "Lurus",
+      "staggered": "Berselang",
+      "close": "Tutup Pengaturan",
+      "done": "Selesai"
+    },
+    "compare": {
+      "start": "Bandingkan Material",
+      "close": "Tutup Perbandingan",
+      "capture": "Simpan sebagai A",
+      "versionA": "Versi A",
+      "versionB": "Versi B",
+      "slider": "Slider perbandingan material",
+      "activeHint": "Versi A terkunci. Pilih material untuk mengubah Versi B.",
+      "inactiveHint": "Bandingkan kombinasi material dalam ruangan yang sama."
+    },
+    "designs": {
+      "title": "Desain Tersimpan",
+      "save": "Simpan Desain",
+      "open": "Buka Desain",
+      "delete": "Hapus Desain",
+      "export": "Ekspor PNG",
+      "exporting": "Mengekspor...",
+      "namePrompt": "Masukkan nama desain:",
+      "empty": "Belum ada desain tersimpan.",
+      "saved": "Desain berhasil disimpan.",
+      "loaded": "Desain berhasil dibuka.",
+      "deleted": "Desain telah dihapus.",
+      "exported": "Hasil ekspor PNG siap.",
+      "saveFailed": "Tidak dapat memperbarui desain tersimpan.",
+      "loadFailed": "Beberapa aset ruangan atau material tidak tersedia.",
+      "exportFailed": "Tidak dapat mengekspor visualisasi.",
+      "unavailable": "Material tidak tersedia",
+      "confirmDelete": "Hapus \"{{name}}\"?",
+      "localNotice": "Konfigurasi desain disimpan secara lokal di browser ini.",
+      "storageError": "Penyimpanan lokal tidak tersedia atau berisi data tidak valid."
+    }
   }
 }

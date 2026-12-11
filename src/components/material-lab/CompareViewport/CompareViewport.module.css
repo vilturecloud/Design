@@ -1,0 +1,186 @@
+/* ========================================
+   JATI. — MATERIAL COMPARISON
+   ======================================== */
+
+.comparison {
+  position: absolute;
+  inset: 0;
+
+  z-index: 3;
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+/* VERSION A */
+
+.reference {
+  position: absolute;
+  inset: 0;
+
+  isolation: isolate;
+
+  background: var(--color-surface-secondary);
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+.baseImage {
+  position: absolute;
+  inset: 0;
+
+  z-index: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  user-select: none;
+}
+
+/* VERSION LABELS */
+
+.labelA,
+.labelB {
+  position: absolute;
+
+  top: 145px;
+
+  z-index: 4;
+
+  padding: 10px 16px;
+
+  background: rgba(20, 20, 20, 0.85);
+  color: #ffffff;
+
+  font-family: var(--font-primary);
+  font-size: 9px;
+  font-weight: 400;
+
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.labelA {
+  left: 24px;
+}
+
+.labelB {
+  right: 24px;
+}
+
+/* DIVIDER */
+
+.divider {
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  z-index: 5;
+
+  width: 2px;
+
+  translate: -50% 0;
+
+  background: #ffffff;
+
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.18);
+
+  pointer-events: none;
+}
+
+/* CENTER HANDLE */
+
+.handle {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  translate: -50% -50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  background: #ffffff;
+  color: #222222;
+
+  border-radius: 50%;
+
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+/* INTERACTIVE SLIDER */
+
+.sliderTrack {
+  position: absolute;
+
+  top: 50%;
+  left: 0;
+  right: 0;
+
+  z-index: 6;
+
+  height: 50px;
+
+  translate: 0 -50%;
+
+  pointer-events: auto;
+}
+
+.slider {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  margin: 0;
+
+  opacity: 0;
+
+  cursor: ew-resize;
+
+  touch-action: pan-y;
+}
+
+.comparison:focus-within .handle {
+  outline: 2px solid #777777;
+  outline-offset: 4px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .labelA,
+  .labelB {
+    top: 85px;
+
+    padding: 7px 10px;
+
+    font-size: 7px;
+  }
+
+  .labelA {
+    left: 12px;
+  }
+
+  .labelB {
+    right: 12px;
+  }
+
+  .handle {
+    width: 34px;
+    height: 34px;
+  }
+}

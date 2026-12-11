@@ -1,33 +1,37 @@
 export const primaryNavigation = [
   {
-    path: "/",
-    label: "navigation.home",
+    path: '/',
+    label: 'navigation.home',
   },
   {
-    path: "/collection",
-    label: "navigation.collection",
+    path: '/collection',
+    label: 'navigation.collection',
   },
   {
-    path: "/inventory",
-    label: "navigation.inventory",
+    path: '/material-lab',
+    label: 'navigation.materialLab',
   },
   {
-    path: "/locations",
-    label: "navigation.locations",
+    path: '/inventory',
+    label: 'navigation.inventory',
   },
-] as const;
+  {
+    path: '/locations',
+    label: 'navigation.locations',
+  },
+] as const
 
 export const secondaryNavigation = [
   {
-    path: "/projects",
-    label: "navigation.projects",
+    path: '/projects',
+    label: 'navigation.projects',
   },
   {
-    path: "/suppliers",
-    label: "navigation.suppliers",
+    path: '/suppliers',
+    label: 'navigation.suppliers',
   },
   {
-    path: "/activity",
-    label: "navigation.activity",
+    path: '/activity',
+    label: 'navigation.activity',
   },
-] as const;
+] as const

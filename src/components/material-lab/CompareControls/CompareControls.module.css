@@ -1,0 +1,61 @@
+.start,
+.controls {
+  display: inline-flex;
+  align-items: center;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+}
+
+.start,
+.controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 42px;
+
+  padding: 10px 16px;
+
+  color: var(--color-text);
+
+  font-family: var(--font-primary);
+  font-size: 11px;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  transition:
+    background 300ms ease,
+    color 300ms ease;
+}
+
+.controls button {
+  border: none;
+}
+
+.start:hover,
+.controls button:hover {
+  background: var(--color-surface-secondary);
+}
+
+.controls .close {
+  padding: 10px 12px;
+
+  border-left: 1px solid var(--color-border);
+}
+
+@media (max-width: 768px) {
+  .start,
+  .controls button {
+    min-height: 38px;
+
+    padding: 8px 12px;
+
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,191 @@
+.dialog {
+  width: min(640px, calc(100% - 32px));
+  max-height: 85dvh;
+
+  margin: auto;
+  padding: 0;
+
+  box-sizing: border-box;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.2);
+
+  overflow: auto;
+}
+
+.dialog::backdrop {
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(5px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 28px;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.eyebrow {
+  color: var(--color-text-secondary);
+
+  font-size: 9px;
+  letter-spacing: 0.15em;
+}
+
+.header h2 {
+  margin: 10px 0 0;
+
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 400;
+
+  letter-spacing: -0.04em;
+}
+
+.body {
+  padding: 0 28px;
+}
+
+.design {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  padding: 24px 0;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.design:last-child {
+  border-bottom: none;
+}
+
+.identity {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1;
+
+  gap: 6px;
+
+  min-width: 0;
+
+  overflow-wrap: anywhere;
+}
+
+.identity strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.identity > span {
+  color: var(--color-text-secondary);
+
+  font-size: 10px;
+}
+
+.surfaces {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  margin-top: 8px;
+
+  color: var(--color-text-secondary);
+
+  font-size: 11px;
+}
+
+.actions {
+  display: flex;
+
+  flex-shrink: 0;
+
+  gap: 8px;
+}
+
+.iconButton {
+  display: grid;
+  place-items: center;
+
+  width: 38px;
+  height: 38px;
+
+  background: transparent;
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  background: var(--color-surface-secondary);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 56px 0;
+
+  color: var(--color-text-secondary);
+
+  text-align: center;
+  font-size: 12px;
+}
+
+.footer {
+  padding: 20px 28px;
+
+  border-top: 1px solid var(--color-border);
+
+  color: var(--color-text-secondary);
+
+  font-size: 10px;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px;
+  }
+
+  .header h2 {
+    font-size: 30px;
+  }
+
+  .body {
+    padding: 0 20px;
+  }
+
+  .design {
+    gap: 12px;
+  }
+
+  .actions {
+    gap: 6px;
+  }
+
+  .iconButton {
+    width: 34px;
+    height: 34px;
+  }
+}

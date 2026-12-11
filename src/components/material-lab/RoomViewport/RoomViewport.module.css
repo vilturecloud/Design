@@ -1,0 +1,348 @@
+.viewport {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+
+  aspect-ratio: 16 / 9;
+
+  background: var(--color-surface-secondary);
+
+  overflow: hidden;
+}
+
+.roomImage {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  user-select: none;
+}
+
+/* PLACEHOLDER */
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 14px;
+
+  color: var(--color-text-secondary);
+}
+
+.placeholder span {
+  font-family: var(--font-display);
+  font-size: 28px;
+}
+
+.placeholder p {
+  margin: 0;
+
+  font-size: 11px;
+
+  text-align: center;
+}
+
+/* EDITORIAL TITLE */
+
+.heading {
+  position: absolute;
+
+  top: 24px;
+  left: 24px;
+
+  z-index: 5;
+
+  padding: 20px 24px;
+
+  background: var(--color-surface);
+}
+
+.eyebrow {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: var(--color-text-secondary);
+
+  font-size: 9px;
+
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.5vw, 52px);
+  font-weight: 400;
+
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+/* ROOM NAME */
+
+.roomName {
+  position: absolute;
+
+  top: 24px;
+  right: 24px;
+
+  z-index: 5;
+
+  padding: 14px 20px;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  font-size: 11px;
+}
+
+/* HOTSPOTS */
+
+.hotspot {
+  position: absolute;
+
+  z-index: 5;
+
+  display: grid;
+  place-items: center;
+
+  width: 36px;
+  height: 36px;
+
+  translate: -50% -50%;
+
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.9);
+  color: #222222;
+
+  cursor: pointer;
+
+  transition: transform 300ms ease;
+}
+
+.hotspot:hover {
+  transform: scale(1.1);
+}
+
+.hotspotActive {
+  background: #222222;
+  color: #ffffff;
+}
+
+/* FLOATING SURFACE CONTROL */
+
+.surfaceControl {
+  position: absolute;
+
+  bottom: 24px;
+  left: 50%;
+
+  translate: -50% 0;
+
+  z-index: 10;
+}
+
+/* EXPANDED VIEW */
+
+.fullscreenButton {
+  position: absolute;
+
+  right: 24px;
+  bottom: 24px;
+
+  z-index: 10;
+
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  cursor: pointer;
+}
+
+.expanded {
+  position: fixed;
+  inset: 0;
+
+  z-index: 1000;
+
+  width: 100%;
+  height: 100dvh;
+
+  aspect-ratio: auto;
+}
+
+@media (max-width: 768px) {
+  .viewport {
+    aspect-ratio: 4 / 3;
+
+    min-height: 300px;
+  }
+
+  .heading {
+    top: 12px;
+    left: 12px;
+
+    padding: 12px 14px;
+  }
+
+  .eyebrow {
+    margin-bottom: 8px;
+
+    font-size: 7px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .roomName {
+    top: 12px;
+    right: 12px;
+
+    padding: 10px;
+
+    font-size: 9px;
+  }
+
+  .surfaceControl {
+    bottom: 12px;
+  }
+
+  .fullscreenButton {
+    right: 12px;
+    bottom: 12px;
+
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* ========================================
+   DEVELOPMENT — SURFACE MASK DEBUG
+   ======================================== */
+
+.maskDebugButton {
+  position: absolute;
+
+  bottom: 24px;
+  left: 24px;
+
+  z-index: 10;
+
+  min-height: 40px;
+
+  padding: 10px 16px;
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  font-family: var(--font-primary);
+  font-size: 10px;
+
+  cursor: pointer;
+}
+
+.maskDebugButton[aria-pressed='true'] {
+  background: var(--color-primary);
+
+  color: var(--color-primary-text);
+}
+
+@media (max-width: 768px) {
+  .maskDebugButton {
+    bottom: 65px;
+    left: 12px;
+
+    min-height: 32px;
+
+    padding: 8px 10px;
+
+    font-size: 9px;
+  }
+}
+
+/* ========================================
+   CALIBRATED ROOM VIEWPORT
+   ======================================== */
+
+.viewport:not(.expanded) {
+  aspect-ratio: 1672 / 941;
+  min-height: 0;
+}
+
+.roomImage {
+  z-index: 0;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .viewport:not(.expanded) {
+    aspect-ratio: 1672 / 941;
+    min-height: 0;
+  }
+}
+
+/* ========================================
+   NATIVE FULLSCREEN PRESENTATION
+   ======================================== */
+
+.viewport:fullscreen {
+  position: relative;
+
+  width: 100vw;
+  height: 100vh;
+
+  min-height: 0;
+
+  aspect-ratio: auto;
+
+  background: #111111;
+}
+
+.viewport:fullscreen .roomImage {
+  object-fit: contain;
+}
+
+/* Clean presentation mode */
+
+.viewport:fullscreen .heading,
+.viewport:fullscreen .roomName,
+.viewport:fullscreen .hotspot,
+.viewport:fullscreen .surfaceControl,
+.viewport:fullscreen .maskDebugButton {
+  display: none;
+}
+
+.viewport:fullscreen .fullscreenButton {
+  right: 24px;
+  bottom: 24px;
+}

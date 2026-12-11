@@ -1,0 +1,374 @@
+/* ========================================
+   JATI. — FLOATING SURFACE SETTINGS
+   ======================================== */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+
+  width: min(340px, 100%);
+  max-height: min(680px, 75dvh);
+
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+}
+
+/* HEADER */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 20px;
+
+  border-bottom: 1px solid var(--color-border);
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.identity h3 {
+  margin: 0 0 5px;
+
+  font-family: var(--font-primary);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.identity span {
+  color: var(--color-text-secondary);
+
+  font-size: 10px;
+}
+
+.close {
+  display: grid;
+  place-items: center;
+
+  width: 32px;
+  height: 32px;
+
+  background: transparent;
+  color: var(--color-text);
+
+  border: none;
+
+  cursor: pointer;
+}
+
+/* SCROLLABLE BODY */
+
+.body {
+  min-height: 0;
+
+  padding: 20px;
+
+  overflow-y: auto;
+
+  scrollbar-width: thin;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  margin-bottom: 24px;
+}
+
+.group:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 8px;
+
+  color: var(--color-text-secondary);
+
+  font-family: var(--font-primary);
+  font-size: 10px;
+
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+}
+
+.value {
+  color: var(--color-text);
+
+  font-size: 11px;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* DIMENSION PRESETS */
+
+.presets {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 6px;
+}
+
+.presets button,
+.rotations button {
+  min-height: 35px;
+
+  padding: 8px;
+
+  background: transparent;
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  font-family: var(--font-primary);
+  font-size: 10px;
+
+  cursor: pointer;
+}
+
+.presets button[aria-pressed='true'],
+.rotations button[aria-pressed='true'] {
+  background: var(--color-primary);
+  color: var(--color-primary-text);
+
+  border-color: var(--color-primary);
+}
+
+/* CUSTOM DIMENSIONS */
+
+.dimensions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+}
+
+.dimensions label {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  min-width: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 10px;
+}
+
+.numberInput {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  min-width: 0;
+
+  padding: 10px;
+
+  border: 1px solid var(--color-border);
+}
+
+.numberInput input {
+  width: 100%;
+  min-width: 0;
+
+  padding: 0;
+
+  color: var(--color-text);
+  background: transparent;
+
+  border: none;
+  outline: none;
+
+  font-size: 12px;
+}
+
+.numberInput:focus-within {
+  border-color: var(--color-text);
+}
+
+/* ROTATION */
+
+.rotations {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 6px;
+}
+
+/* GROUT RANGE */
+
+.range {
+  width: 100%;
+
+  accent-color: var(--color-text);
+
+  cursor: pointer;
+}
+
+.rangeLabels {
+  display: flex;
+  justify-content: space-between;
+
+  color: var(--color-text-secondary);
+
+  font-size: 9px;
+}
+
+/* COLOR SWATCHES */
+
+.colors {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 6px;
+}
+
+.colors button {
+  display: grid;
+  place-items: center;
+
+  width: 30px;
+  height: 30px;
+
+  padding: 3px;
+
+  background: transparent;
+
+  border: 1px solid var(--color-border);
+
+  cursor: pointer;
+}
+
+.colors button[aria-pressed='true'] {
+  border-color: var(--color-text);
+}
+
+.colors button span {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+}
+
+.customColor {
+  width: 30px;
+  height: 30px;
+
+  padding: 2px;
+
+  border: 1px solid var(--color-border);
+
+  background: transparent;
+
+  cursor: pointer;
+}
+
+/* INSTALLATION PATTERNS */
+
+.patterns {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 10px;
+}
+
+.patterns button {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+
+  padding: 8px;
+
+  background: transparent;
+  color: var(--color-text);
+
+  border: 1px solid var(--color-border);
+
+  font-size: 10px;
+
+  cursor: pointer;
+}
+
+.patterns button[aria-pressed='true'] {
+  border-color: var(--color-text);
+}
+
+.patternPreview {
+  width: 100%;
+
+  aspect-ratio: 2 / 1;
+
+  background-color: #c8bba7;
+}
+
+.patternPreview[data-pattern='straight'] {
+  background-image:
+    linear-gradient(to right, #8f877b 1px, transparent 1px),
+    linear-gradient(to bottom, #8f877b 1px, transparent 1px);
+
+  background-size: 40px 20px;
+}
+
+.patternPreview[data-pattern='staggered'] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Crect width='80' height='40' fill='%23c8bba7'/%3E%3Cpath d='M0 0H80M0 20H80M0 40H80M0 0V20M40 0V20M20 20V40M60 20V40' stroke='%238f877b' fill='none'/%3E%3C/svg%3E");
+
+  background-size: 80px 40px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 16px 20px;
+
+  border-top: 1px solid var(--color-border);
+}
+
+.footer button {
+  width: 100%;
+
+  min-height: 40px;
+
+  background: var(--color-primary);
+  color: var(--color-primary-text);
+
+  border: none;
+
+  font-family: var(--font-primary);
+  font-size: 11px;
+
+  cursor: pointer;
+}
